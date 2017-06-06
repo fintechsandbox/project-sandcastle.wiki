@@ -1,9 +1,9 @@
 ![FinTech Sandbox Logo](http://fintechsandbox.org/sites/default/files/fintech-logo_0_0.png)
-# Data Partnerships and Community Resource
+# All Things Data Community Resource
 
-This Wiki will contain **information** and **reviews** about the products offered by the Data Providers as well as the Contact information for the Sandbox members.
+This Wiki will contain **information** and **reviews** about the products offered by our Data Partners as well as Contact information of the Sandbox participants.
 
-A section called **Guides** provides useful checklists and guides for Sandbox Members.
+A section called **Guides** provides useful checklists and guides for Sandbox Participants.
 
 The information contained here will also link to the code contributions listed in the [main repository](https://github.com/closedLoop/fintech-sandbox-curation).
 
