@@ -23,7 +23,7 @@ In particular, each Data Provider section has the following subsections:
  * Reviews
  * Primary Contact
 
-### [[Sandbox Members|Sandbox Members]]
+### [[Sandbox Participant|Sandbox Participant]]
 The complete list of Sandbox Participants are outlined in a table on this page: [[Sandbox Participant List|Sandbox Members]]
 
 Each Sandbox Participant has its own page with detailed biographic, website and contact information.
