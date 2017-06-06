@@ -1,7 +1,7 @@
 ![FinTech Sandbox Logo](http://fintechsandbox.org/sites/default/files/fintech-logo_0_0.png)
-# All Things Data Community Resource
+# All Things Data | Community Resource
 
-This Wiki contains **information** and **reviews** about the products offered by our Data Partners as well as Sandbox participants' contact information.
+This Wiki contains **information** and **reviews** about the products offered by our Data Partners as well as Sandbox Participants' contact information.
 
 A section called **Guides** provides useful checklists and guides for Sandbox Participants.
 
@@ -9,7 +9,7 @@ The information contained here also links to the code contributions listed in th
 
 ## Organization
 
-This Wiki contains two main categories of information **Data Providers** and **Sandbox Participants**
+This Wiki contains: **Data Providers** and **Sandbox Participants**
 
 ### [[Data Providers|Data Providers]]
 The complete list of Data Providers are outlined in a table on this page:  [[Data Provider List|Data Providers]]
