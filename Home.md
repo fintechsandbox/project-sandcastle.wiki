@@ -24,7 +24,7 @@ In particular, each Data Provider section has the following subsections:
  * Primary Contact
 
 ### [[Sandbox Participant|Sandbox Participant]]
-A complete list of Sandbox Participants are outlined in a table on this page: [[Sandbox Participant]|[Sandbox Participant]]
+A complete list of Sandbox Participants are outlined in a table on this page: [Sandbox Participant](https://github.com/fintechsandbox/project-sandcastle/wiki/Sandbox-Participants)
 
 Each Sandbox Participant has its own page with detailed biographic, website and contact information.
 
