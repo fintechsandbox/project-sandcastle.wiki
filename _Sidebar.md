@@ -3,9 +3,9 @@
  * [[Non Sandbox Providers|Non Sandbox Providers]] 
  * [[New Provider Template|provider_template]]
 
-### Sandbox Members
- * [[Member List|Sandbox Members]]
- * [[New Member Template|member_template]]
+### Sandbox Participants
+ * [[Participant List|Sandbox Participants]]
+ * [[New Participant Template|member_template]]
 
 ### Guides
  * Data Agreement
