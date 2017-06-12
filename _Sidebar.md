@@ -3,7 +3,7 @@
  * [[Non Sandbox Providers|Non Sandbox Providers]] 
  * [[New Provider Template|provider_template]]
 
-### Sandbox Participants
+### Sandbox Members
  * [[Participant List|Sandbox Participants]]
  * [[New Participant Template|member_template]]
 
