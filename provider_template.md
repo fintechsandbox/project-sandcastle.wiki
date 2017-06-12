@@ -9,7 +9,7 @@
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to { name }&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to { name }?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to { name }</a> ##
 
-###Information###
+<h2>Information </h2>
 
 | Contact | Details |
 | :-- | :-- |
@@ -24,19 +24,19 @@
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
 
-##Sandbox Member:##
+<h2>Sandbox Member:</h2>
 * Data Provider Since: { provider_start_date }
 
-###Contact Information###
+<h2>Contact Information</h2>
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
 | <img src="{ person1_image }" width="50px"> | { person1_name } | { person1_role } | { person1_email } | { person1_linkedin } | { person1_twitter } | { person1_slack } | { person1_skills } |
 
-# Products #
+<h2> Products </h2>
 Below is a list of Products offered by this data provider.
 
-### Sample Product ###
+<h2> Sample Product </h2>
 { product1_description }
 
 **Business Model Specs:**
@@ -54,7 +54,7 @@ Below is a list of Products offered by this data provider.
   * { product1_technical_doc_1 }
   * { product1_technical_doc_2 }
 
-# Reviews #
+<h2> Reviews </h2>
 
 ### { review1_sandbox_member }: { review1_date } ###
 { review1_text }
