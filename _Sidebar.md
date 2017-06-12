@@ -5,7 +5,7 @@
 
 ### Sandbox Participants
  * [[Participant List|Sandbox Participants]]
- * [New Participant Template](https://github.com/closedLoop/fintech-sandbox-curation/wiki/member_template)
+ * [New Participant Template](https://github.com/fintech-sandbox-curation/wiki/member_template)
 
 ### Guides
  * Data Agreement
