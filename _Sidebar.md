@@ -5,7 +5,7 @@
 
 ### Sandbox Participants
  * [[Participant List|Sandbox Participants]]
- * [[New Participant Template|member_template]]
+ * [[New Participant Template(member_template.md)]
 
 ### Guides
  * Data Agreement
