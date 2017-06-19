@@ -2,7 +2,7 @@
 ========
 https://pwportfolioanalytics.com
 
-PWPA combines academic rigour with industry best practice to open up the portfolio management black box and show investors the "nutrition facts" behind their investments.
+PWPA combines academic rigour with industry best practice to open up the portfolio management black box and show investors the "nutrition facts" behind both their investments and their retirement plans.
 
 <h2>Information</h2>
 
