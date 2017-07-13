@@ -9,7 +9,6 @@ Enhance Solutions With Quality Content
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to Morningstar, Inc.&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to Morningstar, Inc.?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to Morningstar, Inc.</a> ##
 
-###Information###
 
 | Contact | Details |
 | :-- | :-- |
@@ -21,13 +20,9 @@ Enhance Solutions With Quality Content
 | --- |
 | <a href="{ twitter }"><img src="images/icons/twitter.png" width="50px"></img>{ twitter }</a> |
 | <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
-| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
+| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> | 
 
-
-##Sandbox Member:##
-* Data Provider Since: { provider_start_date }
-
-###Contact Information###
+# Contact Information #
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
@@ -62,18 +57,18 @@ Below is a list of Products offered by this data provider.
 ### { review2_sandbox_member }: { review2_date } ###
 { review2_text }
 
-# OLD README.md #
+### OLD README.md ###
 
-## Step 1: talk to rep and figure out which data you're looking for
+**Step 1**: talk to rep and figure out which data you're looking for
 There is an incomplete overlap between their bulk FTP data feed and their APIs. So you'll need
 to know which place to go get what you want.
 
-## Step 2: decide which data source you you'll connect to
+**Step 2**: decide which data source you you'll connect to
 
-## Step 3: they'll give you the relevant credentials and docs.
+**Step 3**: they'll give you the relevant credentials and docs.
 
-## They're super-responsive (Anthony Ternini - anthony.ternini@moningstar.com, also Kelly Flowers as tech contact)
-Same day responses, only a few days to get going.
+*They're super-responsive (Anthony Ternini - anthony.ternini@morningstar.com, also Kelly Flowers as tech contact)
+Same day responses, only a few days to get going.*
 
 * They assign you an integation engineer to work with while bilding your first connection to them
 * Then once you're up and running, they transition you to a permanent tech contact for all questions
