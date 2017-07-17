@@ -19,7 +19,7 @@ Financial markets intelligence
 
 | Social Media |
 | --- |
-| <a href="{ https://twitter.com/terramanta }"><img src="images/icons/twitter.png" width="50px"></img>{ https://twitter.com/terramanta }</a> |
+| <a href="{ https://twitter.com/terramanta }"><img src="images/icons/twitter.png" width="50px"></img> https://twitter.com/terramanta </a> |
 
 
 
