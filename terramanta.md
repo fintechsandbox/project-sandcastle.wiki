@@ -1,5 +1,5 @@
-[[TerraManta logo]]
-{ TerraManta }
+[[TerraManta]]
+{ Financial markets intelligence }
 ========
 <a href="{ http://www.terramanta.com }">{ http://www.terramanta.com }</a>
 
