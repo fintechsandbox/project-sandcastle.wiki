@@ -1,7 +1,7 @@
 [[TerraManta logo]]
 { TerraManta }
 ========
-<a href="{ http://www.terramanta.com }">{ http://www.terramanta.com }</a>
+<a href="{ TerraManta }">{ http://www.terramanta.com }</a>
 
 <a href="{ http://fintechsandbox.org/startup/terramanta }">Public Sandbox Description</a>
 
