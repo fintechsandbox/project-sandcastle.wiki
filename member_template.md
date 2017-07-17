@@ -1,7 +1,7 @@
 [[images/{ logo }]]
-{ name }
+{ TerraManta }
 ========
-<a href="{ website }">{ website }</a>
+<a href="{ http://www.terramanta.com }">{ http://www.terramanta.com }</a>
 
 <a href="{ sandbox_website }">Public Sandbox Description</a>
 
