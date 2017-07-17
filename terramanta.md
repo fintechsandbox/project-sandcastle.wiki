@@ -1,4 +1,4 @@
-[[images/{ logo }]]
+[[TerraManta logo]]
 { TerraManta }
 ========
 <a href="{ http://www.terramanta.com }">{ http://www.terramanta.com }</a>
