@@ -37,5 +37,4 @@ Financial markets intelligence
 <h2>Products</h2>
 TerraManta for Crude Oil
 <h3> Product Description </h3>
-<a href="{ http://demo.terramanta.com }"> http://demo.terramanta.com </a>
-<a href="{ http://www.terramanta.com }"> http://www.terramanta.com </a>
+TerraManta for Crude oil identifies and quantifies geo political drivers which impact crude oil prices. By analyzing fundamental factors (supply / demand / inventory / distribution) and geo political drivers, TerraManta offers a quantum leap in commodities price intelligence and analytics for commodity traders, industry analysts, and procurement specialists. http://demo.terramanta.com </a>
