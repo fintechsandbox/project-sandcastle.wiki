@@ -31,7 +31,7 @@ TerraManta mission: help investors gain deeper insights by analyzing growing vol
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
-| <img src="{ person1_image }" width="50px"> |  Leon Kotovich |  CEO  |  Leon.Kotovich@terramanta.com  |  https://www.linkedin.com/in/leonkotovich/  | @leonkotovich | @leon.kotovich |
+| <img src="http://www.terramanta.com/images/team/lk.png" width="50px"> |  Leon Kotovich |  CEO  |  Leon.Kotovich@terramanta.com  |  https://www.linkedin.com/in/leonkotovich/  | @leonkotovich | @leon.kotovich |
 | <img src="{ person1_image }" width="50px"> | Andrei Klimanov | COO | Andrei.Klimanov@terramanta.com | https://www.linkedin.com/in/andreiklimanov/ | @mr_klimanov_as | @aklimanov |
 
 <h2>Products</h2>
