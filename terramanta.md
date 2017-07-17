@@ -24,8 +24,8 @@ Financial markets intelligence
 
 
 <h2>Sandbox Member</h2>
-* Member Since: { sandbox_start_date }
-* Alumni Since: { sandbox_alumni_start_date }
+* Member Since: { May 31th, 2017 }
+* Alumni Since: { - }
 
 <h2>Contact Information</h2>
 
