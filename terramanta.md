@@ -13,9 +13,9 @@ Financial markets intelligence
 
 | Contact | Details |
 | :-- | :-- |
-| <a href="mailto:{ all@terramanta.com }"><img src="images/icons/email.png" width="50px"></img> all@terramanta.com </a> | <a href="{ linkedin }"><img src="images/icons/linkedin.png" width="50px"></img>{ linkedin }</a> |
-| <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a> |
-| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a> |
+| <a href="mailto:{ all@terramanta.com }"><img src="images/icons/email.png" width="50px"></img> all@terramanta.com </a> | <a href="{ https://www.linkedin.com/company-beta/10688455/ }"><img src="images/icons/linkedin.png" width="50px"></img> linkedin </a> |
+| <a href="tel:{ +1.804.728.0077 }"><img src="images/icons/phone.png" width="50px"></img> phone </a>    | <a href="{ https://www.crunchbase.com/organization/privaclouds-com }"><img src="images/icons/crunchbase.jpg" width="50px"></img> crunchbase </a> |
+| | |
 
 | Social Media |
 | --- |
