@@ -19,9 +19,8 @@ Financial markets intelligence
 
 | Social Media |
 | --- |
-| <a href="{ twitter }"><img src="images/icons/twitter.png" width="50px"></img>{ twitter }</a> |
-| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
-| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
+| <a href="{ https://twitter.com/terramanta }"><img src="images/icons/twitter.png" width="50px"></img>{ https://twitter.com/terramanta }</a> |
+
 
 
 <h2>Sandbox Member</h2>
