@@ -1,7 +1,7 @@
 [[TerraManta]]
 Financial markets intelligence
 ========
-<a href="{ http://www.terramanta.com }">{ http://www.terramanta.com }</a>
+<a href="{ http://www.terramanta.com }"> http://www.terramanta.com </a>
 
 <a href="{ Public Sandbox Description }">Public Sandbox Description</a>
 
