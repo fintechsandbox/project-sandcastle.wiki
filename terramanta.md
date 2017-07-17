@@ -3,7 +3,7 @@
 ========
 <a href="{ http://www.terramanta.com }">{ http://www.terramanta.com }</a>
 
-<a href="{ sandbox_website }">Public Sandbox Description</a>
+<a href="{ http://fintechsandbox.org/startup/terramanta }">Public Sandbox Description</a>
 
 { description }
 
