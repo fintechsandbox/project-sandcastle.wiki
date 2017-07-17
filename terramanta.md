@@ -3,7 +3,7 @@ Financial markets intelligence
 ========
 <a href="{ http://www.terramanta.com }"> http://www.terramanta.com </a>
 
-<a href="{ http://fintechsandbox.org/startup/terramanta }"> Public Sandbox Description </a>
+<a href="{ http://fintechsandbox.org/startup/terramanta }"> http://fintechsandbox.org/startup/terramanta </a>
 
 { TerraManta mission: help investors gain deeper insights by analyzing growing volume of unstructured data using Natural Language Technology and Machine Learning technology. Words matter in financial markets. For example, crude oil prices are influenced by not only fundamental factors -dollar exchange rate, supply/demand/inventory changes, but also by geopolitical events which often override market fundamentals: geopolitical shifts, strategic motivations of nations, alliances, rivalries, economic cycles and even the weather. Almost all information about geopolitical events is unstructured, continues to grow, and can no longer be effectively analyzed by human analysts. TerraManta analyzes unstructured data (news, reports, private data sources) and structured data (fundamentals) to identify drivers in selected financial markets, providing more insights about price volatility and reducing economic risks. }
 
