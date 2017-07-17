@@ -31,13 +31,11 @@ Financial markets intelligence
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
-| <img src="{ person1_image }" width="50px"> |  Leon  |  CEO  |  Leon.Kotovich@terramanta.com  |  https://www.linkedin.com/in/leonkotovich/  | @leonkotovich | @leon.kotovich |
-| <img src="{ person1_image }" width="50px"> | Andrei | COO | Andrei.Klimanov@terramanta.com | https://www.linkedin.com/in/andreiklimanov/ | @mr_klimanov_as | @aklimanov |
+| <img src="{ person1_image }" width="50px"> |  Leon Kotovich |  CEO  |  Leon.Kotovich@terramanta.com  |  https://www.linkedin.com/in/leonkotovich/  | @leonkotovich | @leon.kotovich |
+| <img src="{ person1_image }" width="50px"> | Andrei Klimanov | COO | Andrei.Klimanov@terramanta.com | https://www.linkedin.com/in/andreiklimanov/ | @mr_klimanov_as | @aklimanov |
 
 <h2>Products</h2>
 TerraManta for Crude Oil
-<h3> Contributed To </h3>
 <h3> Product Description </h3>
 <a href="{ http://demo.terramanta.com }"> http://demo.terramanta.com </a>
-
-A description of the product being offered (very similar format to Data-Provider).
+<a href="{ http://www.terramanta.com }"> http://www.terramanta.com </a>
