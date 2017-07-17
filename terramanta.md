@@ -24,14 +24,15 @@ Financial markets intelligence
 
 
 <h2>Sandbox Member</h2>
-* Member Since: { May 31th, 2017 }
-* Alumni Since: { - }
+* Member Since:  May 31th, 2017
+* Alumni Since:  - 
 
 <h2>Contact Information</h2>
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
-| <img src="{ person1_image }" width="50px"> | { person1_name } | { person1_role } | { person1_email } | { person1_linkedin } | { person1_twitter } | { person1_slack } | { person1_skills } |
+| <img src="{ person1_image }" width="50px"> | { Leon } | { CEO } | { Leon.Kotovich@terramanta.com } | { person1_linkedin } | { person1_twitter } | { person1_slack } |
+| <img src="{ person1_image }" width="50px"> | { Andrei } | { COO } | { Andrei.Klimanov@terramanta.com } | { person1_linkedin } | { person1_twitter } | { person1_slack } |
 
 <h2>Products</h2>
 <h3> Contributed To </h3>
