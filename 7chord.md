@@ -1,13 +1,9 @@
-[[images/{ logo }]]
+[[images/7chord.png]]
 { 7chord }
 ========
 <a href="{ http://www.7-chord.com/ }">{ http://www.7-chord.com/ }</a>
 
 { description }
-
-7chord is a financial technology firm that applies machine learning to automated trading in corporate bonds.
-
-## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to { name }&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to { name }?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to { name }</a> ##
 
 <h2>Information</h2>
 
