@@ -1,7 +1,6 @@
-[[images/7chord.png]]
-{ 7chord }
+![7 Chord](https://pbs.twimg.com/profile_images/835939234133352449/7LGfWuAQ_400x400.jpg)
 ========
-<a href="{ http://www.7-chord.com/ }">{ http://www.7-chord.com/ }</a>
+<a href="{ http://www.7-chord.com/ }">Website</a>
 
 { description }
 
@@ -9,20 +8,16 @@
 
 | Contact | Details |
 | :-- | :-- |
-| <a href="mailto:{ email }"><img src="images/icons/email.png" width="50px"></img>{ email }</a> | <a href="{ linkedin }"><img src="images/icons/linkedin.png" width="50px"></img>{ linkedin }</a> |
+| <a href="mailto: info@7-chord.com"><img src="images/icons/email.png" width="50px"></img>{ email }</a> | <a href="{ linkedin }"><img src="images/icons/linkedin.png" width="50px"></img>{ linkedin }</a> |
 | <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a> |
-| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a> |
+| 
 
 | Social Media |
 | --- |
-| <a href="{ twitter }"><img src="images/icons/twitter.png" width="50px"></img>{ twitter }</a> |
-| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
-| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
-
+| <a href="https://twitter.com/7chordbd"><img src="images/icons/twitter.png" width="50px"></img></a> |
 
 <h2>Sandbox Member</h2>
-* Member Since: { sandbox_start_date }
-* Alumni Since: { sandbox_alumni_start_date }
+* Member Since: Jun 2017
 
 <h2>Contact Information</h2>
 
