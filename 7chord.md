@@ -8,7 +8,7 @@
 
 | Contact | Details |
 | :-- | :-- |
-| <a href="mailto: info@7-chord.com"><img src="images/icons/email.png" width="50px"></img>{ email }</a> | <a href="https://www.linkedin.com/company-beta/10947052/"><img src="images/icons/linkedin.png" width="50px"></img></a> |
+| <a href="mailto: info@7-chord.com"><img src="images/icons/email.png" width="50px"></img></a> | <a href="https://www.linkedin.com/company-beta/10947052/"><img src="images/icons/linkedin.png" width="50px"></img></a> |
 | <a href="tel: 6466885734"><img src="images/icons/phone.png" width="50px"></img></a>    | <a href="https://www.crunchbase.com/organization/7-chord#/entity"><img src="images/icons/crunchbase.jpg" width="50px"></img></a> |
 | 
 
@@ -17,7 +17,7 @@
 | <a href="https://twitter.com/7chordbd"><img src="images/icons/twitter.png" width="50px"></img></a> |
 
 <h2>Sandbox Member</h2>
-* Member Since: Jun 2017
+**Member Since: Jun 2017
 
 <h2>Contact Information</h2>
 
