@@ -11,7 +11,7 @@ MoCaFi is the personal financial platform that puts you in charge.  Join today t
 
 | Contact | Details |
 | :-- | :-- |
-| <a href="mailto:info@mocafi.com"><img src="images/icons/email.png" width="50px"></img>info@mocafi.com</a> | <a href="https://www.linkedin.com/in/wolecoaxum/"><img src="images/icons/linkedin.png" width="50px"></img>wolecoaxum</a> |
+| <a href="mailto:info@mocafi.com"><img src="images/icons/email.png" width="50px"></img>info@mocafi.com</a> | <a href="https://www.linkedin.com/company-beta/10646263/"><img src="images/icons/linkedin.png" width="50px">MoCaFi</img</a> |
 | <a href="tel:646-653-5665"><img src="images/icons/phone.png" width="50px"></img>646-653-5665</a>    |  |
 
 
