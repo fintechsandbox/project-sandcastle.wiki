@@ -27,9 +27,9 @@ MoCaFi is the personal financial platform that puts you in charge.  Join today t
 
 <h2>Contact Information</h2>
 
-| Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
-|---------|------|------|---------------|----------|---------|-------|--------|
-| <img src="{ person1_image }" width="50px"> | { person1_name } | { person1_role } | { person1_email } | { person1_linkedin } | { person1_twitter } | { person1_slack } | { person1_skills } |
+| Profile | Name | Role | Email Address | LinkedIn |  
+|---------|------|------|---------------|----------|
+| <img src="https://mocafi.com/wp-content/uploads/2017/02/WoleCartoon-3-uai-516x518-e1490623943861.png" width="50px"> | Wole Coaxum | Founder & CEO |  wole.coaxum@mocafi.com | https://www.linkedin.com/in/wolecoaxum/ | 
 
 <h2> Products </h2>
 Below is a list of Products offered by this data provider.
