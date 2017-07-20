@@ -38,18 +38,19 @@ Below is a list of Products offered by this data provider.
 <h2> MoCaFi Prepaid Debit Mastercard </h2>
 MoCaFi is a mobile first, data-driven financial technology company that is reimagining financial services for working people to ensure that ALL AMERICANS have access to safe, secure, and affordable financial products and services. New and emerging technologies are ripe with solutions to some of the greatest challenges facing the financially underserved, and MoCaFi is committed to leveraging new technology and data in order to meet the essential financial needs of working people and their families.
 
+
 **Business Model Specs:**
 * Cost or Licensing Structures:
+
 MoCafi Prepaid MasterCard is Safe, Simple and Convenient
-• No overdraft fees
-• No enrollment fee
-• Employees get their pay immediately with direct deposit
-• Shop anywhere Debit MasterCard is accepted, even online or by phone
-• Get cash at ATMs worldwide (Two ATM Transactions a month Free)
-• Zero liability for lost or stolen cards.
-• FDIC-insured
-• Cash Paper Checks to your MoCaFi Prepaid MasterCard, funds can be
-available immediately
+- No overdraft fees
+- No enrollment fee
+- Employees get their pay immediately with direct deposit
+- Shop anywhere Debit MasterCard is accepted, even online or by phone
+- Get cash at ATMs worldwide (Two ATM Transactions a month Free)
+- Zero liability for lost or stolen cards.
+- FDIC-insured
+- Cash Paper Checks to your MoCaFi Prepaid MasterCard, funds can be available immediately
 Nearly everyone is eligible
 
 **Technical Specs:**
