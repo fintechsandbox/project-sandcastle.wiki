@@ -1,41 +1,36 @@
-[[images/{ logo }]]
-{ name }
+[[images/spotme.png]]
 ========
-<a href="{ website }">{ website }</a>
+<a href="http://www.meetspotme.com/">Spotme Website</a>
 
-<a href="{ sandbox_website }">Public Sandbox Description</a>
 
-{ description }
+<a href="http://fintechsandbox.org/startup/spotme-0/">FinTech Sandbox Description</a>
 
-## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to { name }&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to { name }?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to { name }</a> ##
+Spotme is the first mobile application specifically designed for personal, relationship-based loans. Rooted in collaborative finance, our product turns people in your social network into accountable funding sources. Loans should bring people together, not tear them apart.
+
+## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to Spotme&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to Spotme?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to Spotme</a> ##
 
 <h2>Information</h2>
 
 | Contact | Details |
 | :-- | :-- |
-| <a href="mailto:{ email }"><img src="images/icons/email.png" width="50px"></img>{ email }</a> | <a href="{ linkedin }"><img src="images/icons/linkedin.png" width="50px"></img>{ linkedin }</a> |
-| <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a> |
-| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a> |
+| <a href="mailto:shlomibenamar@gmail.com"><img src="images/icons/email.png" width="50px"></img></a> | <a href="https://www.linkedin.com/company-beta/11181396/"><img src="images/icons/linkedin.png" width="50px"></img></a> |
+|     | <a href="https://www.crunchbase.com/organization/spotme-2#/entity"><img src="images/icons/crunchbase.jpg" width="50px"></img></a> |
 
 | Social Media |
 | --- |
-| <a href="{ twitter }"><img src="images/icons/twitter.png" width="50px"></img>{ twitter }</a> |
-| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
-| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
-
+| <a href="https://twitter.com/meetspotme/"><img src="images/icons/twitter.png" width="50px"></img>@meetspotme</a> |
+| <a href="https://www.instagram.com/meetspotme/"><img src="images/icons/instagram.png" width="50px"></img>@meetspotme</a> |
+| <a href="https://www.facebook.com/meetspotme/"><img src="images/icons/facebook.png" width="50px"></img></a> |
 
 <h2>Sandbox Member</h2>
-* Member Since: { sandbox_start_date }
-* Alumni Since: { sandbox_alumni_start_date }
+Member Since: 7/10/17
 
 <h2>Contact Information</h2>
 
-| Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
-|---------|------|------|---------------|----------|---------|-------|--------|
-| <img src="{ person1_image }" width="50px"> | { person1_name } | { person1_role } | { person1_email } | { person1_linkedin } | { person1_twitter } | { person1_slack } | { person1_skills } |
+| Profile | Name | Role | Email Address | LinkedIn |
+|---------|------|------|---------------|----------|
+| | Shlomi Amar | Co-Founder & CEO | <a href="mailto:shlomibenamar@gmail.com"><img src="images/icons/email.png">| <a href="https://www.linkedin.com/in/shlomi-amar-a317a547/ "><img src="images/icons/linkedin.png" width="50px"></img></a> |
 
 <h2>Products</h2>
 <h3> Contributed To </h3>
-Links to repos and wiki articles with details to record their Give Backs.
 <h3> Product Description </h3>
-A description of the product being offered (very similar format to Data-Provider).
