@@ -17,8 +17,8 @@ MoCaFi is the personal financial platform that puts you in charge.  Join today t
 
 | Social Media |
 | --- |
-| <a href="{ twitter }"><img src="images/icons/twitter.png" width="50px"></img>https://twitter.com/MocafiLife</a> |
-| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>https://www.instagram.com/themocafiles/
+| <a href="{ twitter }"><img src="images/icons/twitter.png" width="50px"></img> https://twitter.com/MocafiLife</a> |
+| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img> https://www.instagram.com/themocafiles/
 </a> |
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img> https://www.facebook.com/mocafi/ </a> |
 
