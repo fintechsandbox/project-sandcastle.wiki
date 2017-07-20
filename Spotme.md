@@ -29,7 +29,7 @@ Member Since: 7/10/17
 
 | Profile | Name | Role | Email Address | LinkedIn |
 |---------|------|------|---------------|----------|
-| | Shlomi Amar | Co-Founder & CEO | <a href="mailto:shlomibenamar@gmail.com"><img src="images/icons/email.png">| <a href="https://www.linkedin.com/in/shlomi-amar-a317a547/ "><img src="images/icons/linkedin.png"></img></a> |
+| | Shlomi Amar | Co-Founder & CEO | <a href="mailto:shlomibenamar@gmail.com"><img src="images/icons/email.png" width="50px">| <a href="https://www.linkedin.com/in/shlomi-amar-a317a547/ "><img src="images/icons/linkedin.png" width="50px"></img></a> |
 
 <h2>Products</h2>
 <h3> Contributed To </h3>
