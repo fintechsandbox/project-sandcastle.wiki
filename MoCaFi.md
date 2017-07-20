@@ -55,14 +55,11 @@ Nearly everyone is eligible
 
 **Technical Specs:**
  * Delivery Method: Mobile
- * Update Frequency: { product1_update_frequency }
+ * Update Frequency: Often
 
-**Marketing Materials** (list of pdfs or files that have been uploaded to the wiki)
- * { product1_marketing_doc_1 }
- * { product1_marketing_doc_2 }
-
- **Technical Documents** (list of pdfs or files that have been uploaded to the wiki)
-  * { product1_technical_doc_1 }
-  * { product1_technical_doc_2 }
+**Marketing Materials** 
+ * MoCaFi Flyer
+ * MoCaFi Company Benefits
+ * MoCaFi Comparison of Fees
 
 <h2> Reviews </h2>
