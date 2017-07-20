@@ -8,6 +8,7 @@ MoCaFi is the personal financial platform that puts you in charge.  Join today t
 ## <a href="mailto:info@mocafi.com?subject=Request introduction to MoCaFi&Body=MoCaFi%2c%0d    Could you please introduce my firm to MoCaFi?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to MoCaFi</a> ##
 
 <h2>Information </h2>
+
 | Contact | Details |
 | :-- | :-- |
 | <a href="mailto:{ email }"><img src="images/icons/email.png" width="50px"></img>{ email }</a> | <a href="{ linkedin }"><img src="images/icons/linkedin.png" width="50px"></img>{ linkedin }</a> |
