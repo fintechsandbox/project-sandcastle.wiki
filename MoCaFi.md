@@ -8,6 +8,10 @@ MoCaFi is the personal financial platform that puts you in charge.  Join today t
 ## <a href="mailto:info@mocafi.com?subject=Request introduction to MoCaFi&Body=MoCaFi%2c%0d    Could you please introduce my firm to MoCaFi?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to MoCaFi</a> ##
 
 <h2>Information </h2>
+| Contact | Details |
+| :-- | :-- |
+| <a href="mailto:{ email }"><img src="images/icons/email.png" width="50px"></img>info@mocafi.com</a> | <a href="https://www.linkedin.com/in/wolecoaxum/"><img src="images/icons/linkedin.png" width="50px"></img>{ linkedin }</a> |
+| <a href="tel:646-653-5665"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>    | 
 
 | Social Media |
 | --- |
@@ -18,7 +22,7 @@ MoCaFi is the personal financial platform that puts you in charge.  Join today t
 
 
 <h2>Sandbox Member:</h2>
-* Data Provider Since: { provider_start_date }
+* Data Provider Since: July 2017
 
 <h2>Contact Information</h2>
 
