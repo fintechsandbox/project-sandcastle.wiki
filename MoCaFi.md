@@ -40,7 +40,6 @@ MoCaFi is a mobile first, data-driven financial technology company that is reima
 
 
 **Business Model Specs:**
-* Cost or Licensing Structures:
 
 MoCafi Prepaid MasterCard is Safe, Simple and Convenient
 - No overdraft fees
@@ -51,7 +50,7 @@ MoCafi Prepaid MasterCard is Safe, Simple and Convenient
 - Zero liability for lost or stolen cards.
 - FDIC-insured
 - Cash Paper Checks to your MoCaFi Prepaid MasterCard, funds can be available immediately
-Nearly everyone is eligible
+- Nearly everyone is eligible
 
 **Technical Specs:**
  * Delivery Method: Mobile
