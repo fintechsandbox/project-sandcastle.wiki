@@ -35,14 +35,25 @@ MoCaFi is the personal financial platform that puts you in charge.  Join today t
 <h2> Products </h2>
 Below is a list of Products offered by this data provider.
 
-<h2> Sample Product </h2>
-{ product1_description }
+<h2> MoCaFi Prepaid Debit Mastercard </h2>
+MoCaFi is a mobile first, data-driven financial technology company that is reimagining financial services for working people to ensure that ALL AMERICANS have access to safe, secure, and affordable financial products and services. New and emerging technologies are ripe with solutions to some of the greatest challenges facing the financially underserved, and MoCaFi is committed to leveraging new technology and data in order to meet the essential financial needs of working people and their families.
 
 **Business Model Specs:**
-* Cost or Licensing Structures: { product1_costs }
+* Cost or Licensing Structures:
+MoCafi Prepaid MasterCard is Safe, Simple and Convenient
+• No overdraft fees
+• No enrollment fee
+• Employees get their pay immediately with direct deposit
+• Shop anywhere Debit MasterCard is accepted, even online or by phone
+• Get cash at ATMs worldwide (Two ATM Transactions a month Free)
+• Zero liability for lost or stolen cards.
+• FDIC-insured
+• Cash Paper Checks to your MoCaFi Prepaid MasterCard, funds can be
+available immediately
+Nearly everyone is eligible
 
 **Technical Specs:**
- * Delivery Method: { product1_delivery_method }
+ * Delivery Method: Mobile
  * Update Frequency: { product1_update_frequency }
 
 **Marketing Materials** (list of pdfs or files that have been uploaded to the wiki)
@@ -54,9 +65,3 @@ Below is a list of Products offered by this data provider.
   * { product1_technical_doc_2 }
 
 <h2> Reviews </h2>
-
-### { review1_sandbox_member }: { review1_date } ###
-{ review1_text }
-
-### { review2_sandbox_member }: { review2_date } ###
-{ review2_text }
