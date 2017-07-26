@@ -1,11 +1,14 @@
+###### Copy this code by clicking edit (Don't edit this template file!) 
+###### Then create a new page pasting this code as a basic layout
+###### Edit the curly braces with your company information
 [[images/{ logo }]]
 { name }
 ========
 <a href="{ website }">{ website }</a>
 
-{ description }
+{ Company description }
 
-###Information###
+### Company Information ###
 
 | Contact | Details |
 | :-- | :-- |
@@ -19,11 +22,11 @@
 | <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
-##Sandbox Member:##
+### Sandbox Member: ###
 * Member Since: { sandbox_start_date }
 * Alumni Since: { sandbox_alumni_start_date }
 
-###Contact Information###
+### Team Information ###
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
