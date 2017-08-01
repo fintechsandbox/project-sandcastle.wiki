@@ -9,7 +9,7 @@ StockTwits is the largest social network for investors and traders to contribute
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to StockTwits&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to StockTwits?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to StockTwits</a> ##
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -24,10 +24,10 @@ StockTwits is the largest social network for investors and traders to contribute
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
 
-##Sandbox Member:##
+## Sandbox Member:
 * Data Provider Since: { provider_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
@@ -64,13 +64,13 @@ Below is a list of Products offered by this data provider.
 
 # OLD README.md #
 
-###StockTwits    
+### StockTwits    
 
-####Overview:  
+#### Overview:  
 StockTwits is a financial communication platform mainly for equity investors.  Users can use the analysis of online discussion on stocks to make investment decisions. More than 300,000 investors and public companies use StockTwits, producing an online audience of over 40 million. In addition, StockTwits has a channel for institutional users to send out their messages out broadly.         
 Company website: [stocktwits.com](https://www.stocktwits.com)
 
-####Types of Featured Data:  
+#### Types of Featured Data:  
 - US and Canada equity tickers and currency pairs can be identified in StockTwits.
 - All types of securities can be searched as individual topics if anyone has created the stream.
 - The company created the $TICKER tag to enable and organize “streams” of information around stocks across the web and social media.
@@ -78,7 +78,7 @@ Company website: [stocktwits.com](https://www.stocktwits.com)
 	- Users, which include analysts, media and investors of all types, as well as the public companies themselves, contribute to the stream.
 - StockTwits stream across many financial sites including Yahoo! Finance, CNNMoney, Reuters, TheStreet.com, Bing.com and The Globe and Mail.
 
-####Data Access:  
+#### Data Access:  
 - 	APIs can be used to request data after obtaining authorization or tokens.
 	- Unauthenticated APIs are permitted 200 requests per hour.
 	- Authenticated APIs are permitted 400 requests per hour.
@@ -87,12 +87,12 @@ Company website: [stocktwits.com](https://www.stocktwits.com)
 	- StockTwits organizes conversations around the $TICKER tag (i.e. $AAPL) into “streams” to find information.
 	- Search for stocks, explore trending tickers and follow links to the stream of a related stock or an individual user.
 
-####Data Formats:  
+#### Data Formats:  
 - StockTwits supports the JSON format.  
 
-####Integration with Analytical Tools:  
+#### Integration with Analytical Tools:  
 - Browser extensions and website widgets are available.
 - Integrated with major social platforms, including Twitter, Facebook and LinkedIn.       
 
-####Reference:  
+#### Reference:  
  www.stocktwits.com

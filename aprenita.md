@@ -5,7 +5,7 @@ Aprenita
 
 Aprenita offers mobile app developers an easy, simple and seamless funding solution to accelerate growth and unlock revenue.
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -19,11 +19,11 @@ Aprenita offers mobile app developers an easy, simple and seamless funding solut
 | <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
-##Sandbox Member:##
+## Sandbox Member:
 * Member Since: { sandbox_start_date }
 * Alumni Since: { sandbox_alumni_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|

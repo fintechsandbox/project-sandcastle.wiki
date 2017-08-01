@@ -5,7 +5,7 @@ Herding Cats
 
 Herding Cats offers a CBR (Case-Based Reasoning) model, in which current real-time patterns are compared to historical data to assess the probability of such events happening again.
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -19,11 +19,11 @@ Herding Cats offers a CBR (Case-Based Reasoning) model, in which current real-ti
 | <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
-##Sandbox Member:##
+## Sandbox Member: 
 * Member Since: { sandbox_start_date }
 * Alumni Since: { sandbox_alumni_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|

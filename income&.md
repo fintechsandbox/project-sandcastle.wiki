@@ -5,7 +5,7 @@ Income&
 
 At Income& we’re reinventing the idea of fixed-income investing. Traditional fixed-income options feature either frustratingly low yields or exceedingly high risk. That’s why we invented the PRIMO, a new kind of investment with high yields and low risk.
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -19,11 +19,11 @@ At Income& we’re reinventing the idea of fixed-income investing. Traditional 
 | <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
-##Sandbox Member:##
+## Sandbox Member:
 * Member Since: { sandbox_start_date }
 * Alumni Since: { sandbox_alumni_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|

@@ -5,7 +5,7 @@ FinancialJuice
 
 A real-time news and financial content social network giving all traders and investors access to market-moving information and all their favorite market commentary via voice and text.
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -19,11 +19,11 @@ A real-time news and financial content social network giving all traders and inv
 | <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
-##Sandbox Member:##
+## Sandbox Member:
 * Member Since: { sandbox_start_date }
 * Alumni Since: { sandbox_alumni_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|

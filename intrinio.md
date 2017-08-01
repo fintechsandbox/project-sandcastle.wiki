@@ -9,7 +9,7 @@ Intrinio provides access to a wealth of financial data through an API for the lo
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to Intrinio&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to Intrinio?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to Intrinio</a> ##
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -24,10 +24,10 @@ Intrinio provides access to a wealth of financial data through an API for the lo
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
 
-##Sandbox Member:##
+## Sandbox Member:
 * Data Provider Since: { provider_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
@@ -63,13 +63,13 @@ Below is a list of Products offered by this data provider.
 { review2_text }
 
 # OLD README.md #
-###Intrinio    
+### Intrinio    
 
-####Overview:  
+#### Overview:  
 Intrinio offers a breadth of investment-grade financial databases ranging from stock prices and economic data to fundamentals and valuations. Over 8000 securities over the US exchanges are available.       
 Company website: [www.intrinio.com](www.intrinio.com)
 
-####Types of Featured Databases:  
+#### Types of Featured Databases:  
 - Historical and daily data is available for all instruments traded on the US exchanges. However, there is 15-minute delay for the daily data. The financial data includes:
     - Equities
     - ETFs
@@ -78,15 +78,15 @@ Company website: [www.intrinio.com](www.intrinio.com)
     - Fundamentals
     - Valuations
 
-####Data Access:  
+#### Data Access:  
 - The data feed is available through a flexible REST API. Basic authentification is offered over HTTPS.
 	- API endpoints:
 	  All URLs referenced in this documentation have the following base:
      https://www.intrinio.com/api/.
 - The valuation model allows users to adjust assumptions and quickly obtain the valuation of a publicly traded company.
 
-####Data Formats:  
+#### Data Formats:  
 * All responses are delivered in JSON formats.
 
-####Integration with Analytical Tools:  
+#### Integration with Analytical Tools:  
 * Excel and Google Sheets, including templates for data retrieval.

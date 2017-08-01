@@ -9,7 +9,7 @@ Accelerate your potential and innovate with diverse data sets.
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to S&P Global Market Intelligence&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to S&P Global Market Intelligence?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to S&P Global Market Intelligence</a> ##
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -24,10 +24,10 @@ Accelerate your potential and innovate with diverse data sets.
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
 
-##Sandbox Member:##
+## Sandbox Member:
 * Data Provider Since: { provider_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
@@ -63,12 +63,12 @@ Below is a list of Products offered by this data provider.
 { review2_text }
 
 # OLD README.md #
-###S&P Capital IQ    
-####Overview:
+### S&P Capital IQ    
+#### Overview:
 S&P Capital IQ is an industry-leading provider for financial data and research. The company has a global coverage for both public and private markets, supplying fundamentals and market data tailored for clients. Either real-time or end-of-day data can be retrieved for equities, fixed income, derivatives and credit products. A list of packages suitable for portfolio managers can be viewed [here](http://www.spcapitaliq.com/our-capabilities/our-capabilities.html#).
 
 
-####Types of Featured Databases:
+#### Types of Featured Databases:
 - Real-time quotes available for both intraday and end-of-day:
     - Pricing of equities, FX, fixed income, ETFs, mutual funds, credit, commodities and derivatives.
     - Macroeconomic data and corporate events.
@@ -80,14 +80,14 @@ S&P Capital IQ is an industry-leading provider for financial data and research. 
  	- Access to S&P and Moody's ratings.
  	- Historical data for global issuers and structured finance data is available since 1922; public finance data dates back to 2008.
 
-####Data Access:
+#### Data Access:
 - Single API available in C++, C# and Java.
 - Web-based access and Excel Plug-In.
 - Data consumption over multicast, TCP/IP and IPC.
 - S&P Capital IQ has software solutions such as Quantfeed and ConsolidatedFEED. More details can be viewed from [here](http://www.spcapitaliq.com/client-solutions/real-time-solutions?tile=low-latency-solutions).
 
-####Data Formats:
+#### Data Formats:
 * JSON format is supported by S&P Capital IQ.
 
-####Reference:
+#### Reference:
 * www.spcapitaliq.com

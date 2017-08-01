@@ -5,7 +5,7 @@ Pit.AI
 
 Pit.AI uses a proprietary, bleeding-edge machine learning technology to create AI agents that mine market inefficiencies in financial markets by themselves, using vast amounts of data.
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -19,11 +19,11 @@ Pit.AI uses a proprietary, bleeding-edge machine learning technology to create A
 | <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
-##Sandbox Member:##
+## Sandbox Member:
 * Member Since: { sandbox_start_date }
 * Alumni Since: { sandbox_alumni_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|

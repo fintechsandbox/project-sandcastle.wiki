@@ -9,7 +9,7 @@ Dun & Bradstreet is a trusted source of business intelligence on public and priv
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to Dun & Bradstreet&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to Dun & Bradstreet?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to Dun & Bradstreet</a> ##
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -24,10 +24,10 @@ Dun & Bradstreet is a trusted source of business intelligence on public and priv
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
 
-##Sandbox Member:##
+## Sandbox Member:
 * Data Provider Since: { provider_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|

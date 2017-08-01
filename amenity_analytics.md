@@ -5,7 +5,7 @@ Amenity Analytics
 
 The world’s most accurate text mining and analytics platform is available to professionals across a variety of industries. Amenity Analytics’ Visual Information Extraction Platform (VIP) empowers users to impute their own logic so they can structure data to reveal important market trends, manage risk and inform better business decisions. 
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -19,11 +19,11 @@ The world’s most accurate text mining and analytics platform is available to p
 | <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
-##Sandbox Member:##
+## Sandbox Member:
 * Member Since: { sandbox_start_date }
 * Alumni Since: { sandbox_alumni_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|

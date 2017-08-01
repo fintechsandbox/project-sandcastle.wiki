@@ -9,7 +9,7 @@ FactSet is a leading provider of financial data and analytic applications for in
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to FactSet&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to FactSet?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to FactSet</a> ##
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -24,10 +24,10 @@ FactSet is a leading provider of financial data and analytic applications for in
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
 
-##Sandbox Member:##
+## Sandbox Member:
 * Data Provider Since: { provider_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
@@ -64,15 +64,15 @@ Below is a list of Products offered by this data provider.
 
 # OLD README.md #
 
-###FactSet
+### FactSet
 
 
-####Overview:  
+#### Overview:  
 With thousands of FactSet-sourced and third-party databases integrated in one flexible analytics platform, FactSet offers industry-leading data solutions that range from real-time data to historical information from many global asset classes.   
 
 Company website: [factset.com](http://www.factset.com)
 
-####Types of Featured Databases:  
+#### Types of Featured Databases:  
 - Supply chain relationships:
     - Identifies how companies conduct their business with one another. Another section in this review will provide more details.
  - Market data:   
@@ -85,7 +85,7 @@ Company website: [factset.com](http://www.factset.com)
 - More types of data can be viewed [here](http://www.factset.com/data).       
 
 
-####Supply Chain Database:
+#### Supply Chain Database:
 - Measure interconnected relationships within and around a stock portfolio that may impact overall performance using relationship types and keywords.
 - Better understand how normal and extreme market environments affect your custom portfolios.
 	- View direct relationships: relationships disclosed by the reporting company.
@@ -94,17 +94,17 @@ Company website: [factset.com](http://www.factset.com)
 	- Content is based only on primary sources, such as company regulatory filings and company websites.
 	- Changes are updated upon news release and corporate actions are monitored daily.
 
-####Data Access:  
+#### Data Access:  
 * API can be used to access data.
 * Here is the [guide](http://www.factset.com/search?client=WWW_frontend&oe=UTF-8&ie=UTF-8&proxystylesheet=WWW_frontend&site=WWW_All&output=xml_no_dtd&sort=date%253AD%253AL%253Ad1&ud=1&btnG=Search&q=API&x=0&y=0) for Java users.
 
-####Data Formats:  []()
+#### Data Formats:  []()
 * Streaming data: FactSet supports C++, C#, Java, COM, Python and VB programming languages.
 * Snapshot data: XML, CSV, or HTML formats are available.
 * Historical data: data is returned in the CSV format.
 * The company also integrates with Order Management System (OMS) platform.
 
-####Reference     
+#### Reference     
 * www.factset.com
 
 # Kyper Data

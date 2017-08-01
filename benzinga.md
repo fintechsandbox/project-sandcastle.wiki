@@ -9,7 +9,7 @@ Who we are
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to Benzinga&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to Benzinga?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to Benzinga</a> ##
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -24,10 +24,10 @@ Who we are
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
 
-##Sandbox Member:##
+## Sandbox Member:
 * Data Provider Since: { provider_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
@@ -63,16 +63,16 @@ Below is a list of Products offered by this data provider.
 { review2_text }
 
 # OLD README.md #
-###BenZinga    
+### BenZinga    
 
-####Overview:
+#### Overview:
 BenZinga databases mainly cover the US market. It offers online financial news and end-of-day pricing of the markets, including the US fundamental data and dividend information.               
 
 Moreover, BenZinga has Playground Datasets which serve as a platform for external and niche data providers. Estimize, one of the databases we have reviewed, is also part of the platform.    
 
 Company website: [cloud.benzinga.com](http://cloud.benzinga.com/corporate-and-market-financial-data/)
 
-####Types of Featured Databases:  
+#### Types of Featured Databases:  
 - Benzinga's team of data analysts monitor the major US market to provide the following equity data:    
     - EPS & revenues
 		- Company guidance estimates
@@ -85,5 +85,5 @@ Company website: [cloud.benzinga.com](http://cloud.benzinga.com/corporate-and-ma
 		- Segmentation data
 
 
-####Data Access and Format:  
+#### Data Access and Format:  
 - BenZinga API delivers the data in pull-based XML and JSON formats.

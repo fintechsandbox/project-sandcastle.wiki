@@ -5,7 +5,7 @@ Algoriz
 
 Algoriz is building an AI-based platform that enables users to construct tradingalgorithms in plain English, with zero coding required.  For example, you can say:“If AAPL is up 3% from yesterday and the S&P is down, buy 100 shares of AAPL”. Algoriz converts the expression to a trading algorithm that can be backtested and deployed instantaneously.
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -19,11 +19,11 @@ Algoriz is building an AI-based platform that enables users to construct trading
 | <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
-##Sandbox Member:##
+## Sandbox Member:
 * Member Since: { sandbox_start_date }
 * Alumni Since: { sandbox_alumni_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|

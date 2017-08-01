@@ -9,7 +9,7 @@ SIX Financial Information is a leading provider of first-rate market and referen
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to SIX Financial Information&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to SIX Financial Information?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to SIX Financial Information</a> ##
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -24,10 +24,10 @@ SIX Financial Information is a leading provider of first-rate market and referen
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
 
-##Sandbox Member:##
+## Sandbox Member:
 * Data Provider Since: { provider_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
@@ -63,19 +63,19 @@ Below is a list of Products offered by this data provider.
 { review2_text }
 
 # Old README.md #
-###SIX    
+### SIX    
 
-####Overview:
+#### Overview:
 SIX Financial Information maintains a real-time database of financial data supplied from 1,500 global securities exchanges, institutional contributors and proprietary sources. SIX’s market data service is accessible via consolidated feeds, mobile platforms or desktop display terminals.       
 Company website: [six-financial-information.com](http://www.six-financial-information.com/en/home/global-data-services/market-data.html)
 
-####Types of Featured Databases:  
+#### Types of Featured Databases:  
 -  The types of data feeds available from SIX are:
     - Real-time data
     - Historical data
     - End-of-day data  
 
-####Language Supported:  
+#### Language Supported:  
 -  APIs are supported by VC++, C#, VB.NET, Java.
 -  XML and HTML formats for the data.
 -  More details are on the way from their sales team.

@@ -5,7 +5,7 @@ Finfox
 
 Satoru provides small business owners peace of mind by automating management of their cash reserves with AI algorithms. Our platform learns the trends of their business, determines optimal reserve levels, and sets cash aside at appropriate moments for future expected needs. Business owners can focus more on their craft and worry less about finances.
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -19,11 +19,11 @@ Satoru provides small business owners peace of mind by automating management of 
 | <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
-##Sandbox Member:##
+## Sandbox Member:
 * Member Since: { sandbox_start_date }
 * Alumni Since: { sandbox_alumni_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|

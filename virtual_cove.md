@@ -5,7 +5,7 @@ Virtual Cove
 
 Virtual Cove offers entirely new ways to explore financial data and extract insight faster. Our patent-pending approach for compressing data at the user interface is made possible by virtual & mixed reality. Find uncontested sources of alpha by applying your experience with now understanding orders of magnitude more data and complex relationships.
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -19,11 +19,11 @@ Virtual Cove offers entirely new ways to explore financial data and extract insi
 | <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
-##Sandbox Member:##
+## Sandbox Member:
 * Member Since: { sandbox_start_date }
 * Alumni Since: { sandbox_alumni_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|

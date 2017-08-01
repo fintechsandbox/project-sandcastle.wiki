@@ -5,7 +5,7 @@ Seed CX
 
 Seed CX is a global exchange for emerging commodities. The goal of Seed CX is to provide sophisticated trading infrastructure to markets that have just recently become accessible due to dramatic restructuring, regulatory change or societal paradigm shift. As an integrated solution, Seed will provide a derivatives trading platform, a wholesale marketplace, and a pricing data feed for participants. Seed’s first commodity is industrial hemp, a plant which is grown for an array of uses including building materials, batteries, paper, biofuel, clothing, makeup, and food.
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -19,11 +19,11 @@ Seed CX is a global exchange for emerging commodities. The goal of Seed CX is to
 | <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
-##Sandbox Member:##
+## Sandbox Member:
 * Member Since: { sandbox_start_date }
 * Alumni Since: { sandbox_alumni_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|

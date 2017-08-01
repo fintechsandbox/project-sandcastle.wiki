@@ -5,7 +5,7 @@ OpenInvest
 
 Open Invest is a YCombinator-backed startup with the mission to mainstream socially responsible investing.  Open Invest is the world’s first SRI (Socially Responsible Investing)-focused online investment platform.  Our powerful tools allow users to dynamically customize their portfolios based on their values, at low cost, and share their views with others.  Open Invest makes responsible investing fun, easy, and social.
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -19,11 +19,11 @@ Open Invest is a YCombinator-backed startup with the mission to mainstream socia
 | <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
-##Sandbox Member:##
+## Sandbox Member:
 * Member Since: { sandbox_start_date }
 * Alumni Since: { sandbox_alumni_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|

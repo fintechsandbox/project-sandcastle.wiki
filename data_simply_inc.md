@@ -10,7 +10,7 @@ Data Simply uses machine intelligence to see insights from unstructured data (wo
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to Data Simply&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to Data Simply?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to Data Simply</a> ##
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -24,12 +24,12 @@ Data Simply uses machine intelligence to see insights from unstructured data (wo
 | <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
-##Sandbox Member:##
+## Sandbox Member:
 * Member Since: { sandbox_start_date }
 * Alumni Since: { sandbox_alumni_start_date }
 * Data Provider Since: 2017-01-06
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
@@ -41,7 +41,7 @@ Links to repos and wiki articles with details to record their **Give Backs**
 ### Product Description ###
 A description of the product being offered (very similar format to Data-Provider)
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|

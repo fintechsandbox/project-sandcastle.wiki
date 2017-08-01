@@ -9,7 +9,7 @@ CME Group, the world’s leading and most diverse derivatives marketplace, is wh
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to CME Group&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to CME Group?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to CME Group</a> ##
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -24,10 +24,10 @@ CME Group, the world’s leading and most diverse derivatives marketplace, is wh
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
 
-##Sandbox Member:##
+## Sandbox Member:
 * Data Provider Since: { provider_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
@@ -63,13 +63,13 @@ Below is a list of Products offered by this data provider.
 { review2_text }
 
 # OLD README.md #
-###CME    
+### CME    
 
-####Overview:  
+#### Overview:  
 CME provides detailed information for all of its trading contracts. Historical, end-of-day and real-time datasets are available since the start date of the products. The company also charges subscriptions for E-quotes, regulatory reporting and repository.     
  Company website: [cmegroup.com](http://www.cmegroup.com/).
 
-####Types of Featured Databases:  
+#### Types of Featured Databases:  
 - CME datasets provide the following data:            
 	- End-of-day market data for all CME contracts.       
 	- Historical market data since the start date for CME contracts.       
@@ -84,6 +84,6 @@ CME provides detailed information for all of its trading contracts. Historical, 
 		- Options and OTC       
 		- Agricultural, energy, metals, weather and real estate    
 
-####Data format:  
+#### Data format:  
 - CSV formats for historical and end-of-day datasets.
 - FIX/FAST formats for real-time datasets. Click [here](http://www.cmegroup.com/confluence/display/EPICSANDBOX/Streamlined+Market+Data) fore more details.

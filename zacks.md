@@ -9,7 +9,7 @@ Zacks began in 1978 collecting the individual EPS estimates for over 4,400 US an
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to Zacks&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to Zacks?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to Zacks</a> ##
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -24,10 +24,10 @@ Zacks began in 1978 collecting the individual EPS estimates for over 4,400 US an
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
 
-##Sandbox Member:##
+## Sandbox Member:
 * Data Provider Since: { provider_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
@@ -63,23 +63,23 @@ Below is a list of Products offered by this data provider.
 { review2_text }
 
 # Old README.md #
-###Zacks
-####Overview:  
+### Zacks
+#### Overview:  
 Zacks offers extensive datasets with access to over 25 years of 16,000+ active and inactive US and Canada traded stocks. Zacks produces data in the areas of company financial statements, consensus earnings estimates, sales estimates, target prices, analyst ratings, splits and dividends.   
 Company website: [zacksdata.com](http://www.zacksdata.com/).
 
-####Types of Featured Databases:  
+#### Types of Featured Databases:  
 - Consensus Data
 - Fundamental Data for US and Canada traded firms
 - Splits, dividends and corporate actions
 - Institutional holdings, insider transactions and [more](http://www.zacksdata.com/)
 
-####Data Access and Format:
+#### Data Access and Format:
 - FTP: raw data files can be delivered via FTP in several formats: CSV, Microsoft Excel or XML.
 - API: data can be delivered in the form of an API in XML or JSON format.
 - Software Viewing Platform
 - Excel: a direct link from within Excel to the full database is provided in the ZRS 5.0 system.
 - SQL: The fundamental data is also available as a SQL database.
 
-####Reference:
+#### Reference:
 - www.zacksdata.com

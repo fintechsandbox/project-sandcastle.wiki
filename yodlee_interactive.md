@@ -9,7 +9,7 @@ About Yodlee
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to Yodlee Interactive&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to Yodlee Interactive?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to Yodlee Interactive</a> ##
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -24,10 +24,10 @@ About Yodlee
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
 
-##Sandbox Member:##
+## Sandbox Member:
 * Data Provider Since: { provider_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
@@ -63,7 +63,7 @@ Below is a list of Products offered by this data provider.
 { review2_text }
 
 # OLD README.md #
-#AlphaPack initial yodlee
+# AlphaPack initial yodlee
 
 We're using Yodlee Interactive's Aggregation API. It comes in both SOAP and REST API formats. We use REST. See their [REST Quick Start Guide](https://developer.yodlee.com/Aggregation_API/Aggregation_Quickstart/Aggregation_REST_Quick_Start_Guide).
 

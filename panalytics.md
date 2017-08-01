@@ -5,7 +5,7 @@ Panalytics
 
 Panalytics provides software to help Financial Services firms better identify, manage and respond to regulatory compliance risk and violations. By merging the latest techniques in violation identification with the proven workflow of traditional surveillance solutions, Panalytics offers firms the first viable alternative to broken and outdated surveillance processes and tools.
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -19,11 +19,11 @@ Panalytics provides software to help Financial Services firms better identify, m
 | <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
-##Sandbox Member:##
+## Sandbox Member:
 * Member Since: { sandbox_start_date }
 * Alumni Since: { sandbox_alumni_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|

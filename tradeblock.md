@@ -9,7 +9,7 @@ TradeBlock serves financial institutions with execution and analysis tools that 
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to TradeBlock&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to TradeBlock?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to TradeBlock</a> ##
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -24,10 +24,10 @@ TradeBlock serves financial institutions with execution and analysis tools that 
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
 
-##Sandbox Member:##
+## Sandbox Member:
 * Data Provider Since: { provider_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|

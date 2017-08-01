@@ -9,7 +9,7 @@ TagniFi is bringing financial data into the modern age with affordable subscript
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to TagniFi&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to TagniFi?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to TagniFi</a> ##
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -24,10 +24,10 @@ TagniFi is bringing financial data into the modern age with affordable subscript
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
 
-##Sandbox Member:##
+## Sandbox Member:
 * Data Provider Since: { provider_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
@@ -64,13 +64,13 @@ Below is a list of Products offered by this data provider.
 
 # OLD README.md #
 
-###TagniFi    
+### TagniFi    
 
-####Overview:  
+#### Overview:  
 TagniFi offers financial solutions of fundamental and end-of-day market datasets, including company valuations for the purpose of portfolio analysis and financial modelling. While the data can be requested using APIs, its system can also be integrated into existing models and are supported by Excel add-ins. Company website: [tagnifi.com](https://www.tagnifi.com)
 
 
-####Types of Featured Databases:  
+#### Types of Featured Databases:  
 - TagniFi Fundamentals Database (charged service)    
 	- Low-latency flagship dataset contains standardized fundamental data for the US market as below:  
 		- Balance sheet  
@@ -89,14 +89,14 @@ TagniFi offers financial solutions of fundamental and end-of-day market datasets
 	- Time series include CPI, treasury rates, GDP, unemployment rates, money supply, and employment statistics.
 	- More details regarding databases can be viewed [here](http://docs.tagnifi.com/).
 
-####Data Access:
+#### Data Access:
 - APIs can be used to retrieve the data:
 	- Authenticate via Basic Auth over SSL.
 	- Heavily leverage HTTP status codes for all responses.
 	- More details can be viewed at doc.tagnifi.com or [here](http://docs.tagnifi.com/category/19-overview).
 
-####Data Formats:
+#### Data Formats:
 * JSON format is supported by the API.       
 
-####Reference:
+#### Reference:
 - www.tagnifi.com

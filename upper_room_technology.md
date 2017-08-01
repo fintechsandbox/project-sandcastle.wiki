@@ -5,7 +5,7 @@ Upper Room Technology
 
 Upper Room Technology has created an algorithmic bond-trading product, which will transform institutional bond trading. By melding together an intelligent bond-oriented algorithm, available bond supply, bond trading workflow, value metrics and compliance, Upper Room Technology has developed a commercially unique product.
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -19,11 +19,11 @@ Upper Room Technology has created an algorithmic bond-trading product, which wil
 | <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
-##Sandbox Member:##
+## Sandbox Member:
 * Member Since: { sandbox_start_date }
 * Alumni Since: { sandbox_alumni_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|

@@ -5,7 +5,7 @@ Peeptrade
 
 Peeptrade is a financial information platform  where anyone can see what top traders are doing with their own money, in real time. Users can unlock the profiles of top traders to find their portfolios, new trades, and exclusive opinions. They can also see trending financial news, connect with other users on public message boards, and enter trading contests.
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -19,11 +19,11 @@ Peeptrade is a financial information platform  where anyone can see what top tr
 | <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
-##Sandbox Member:##
+## Sandbox Member:
 * Member Since: { sandbox_start_date }
 * Alumni Since: { sandbox_alumni_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|

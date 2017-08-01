@@ -5,7 +5,7 @@ Trigger
 
 Trigger helps you manage your portfolio by simplifying your investment ideas. We make it easy to execute and share your views via an IF THIS THEN THAT statement, called a Trigger. Use your linked brokerage account to get real-time alerts on the events you are about and place orders immediately after your trigger has fired. 
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -19,11 +19,11 @@ Trigger helps you manage your portfolio by simplifying your investment ideas. We
 | <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
-##Sandbox Member:##
+## Sandbox Member:
 * Member Since: { sandbox_start_date }
 * Alumni Since: { sandbox_alumni_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|

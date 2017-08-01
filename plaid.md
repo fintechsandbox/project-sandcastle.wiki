@@ -9,7 +9,7 @@ Plaid makes building financial technology simple by fixing the infrastructure of
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to Plaid&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to Plaid?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to Plaid</a> ##
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -24,10 +24,10 @@ Plaid makes building financial technology simple by fixing the infrastructure of
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
 
-##Sandbox Member:##
+## Sandbox Member:
 * Data Provider Since: { provider_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|

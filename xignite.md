@@ -9,7 +9,7 @@ Xignite, Inc. is the leading provider of market data cloud solutions.  Xignite 
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to Xignite&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to Xignite?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to Xignite</a> ##
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -24,10 +24,10 @@ Xignite, Inc. is the leading provider of market data cloud solutions.  Xignite 
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
 
-##Sandbox Member:##
+## Sandbox Member:
 * Data Provider Since: { provider_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
@@ -65,12 +65,12 @@ Below is a list of Products offered by this data provider.
 
 # OLD README.md #
 
-###Xignite    
+### Xignite    
 
-####Overview:  
+#### Overview:  
 Xignite, Inc. is a financial information provider of market data cloud solutions. Their databases provide fundamental, end-of-day and real-time data. The company makes sourcing and integrating real-time and reference market data into apps and devices. Company website: [www.xignite.com](http://www.xignite.com)
 
-####Types of Featured Databases:  
+#### Types of Featured Databases:  
 - Global datasets are available from exchanges, central banks and statistical agencies.  The financial databases available to FinTech Sandbox include the following:
     - Equities
     - Indices
@@ -79,7 +79,7 @@ Xignite, Inc. is a financial information provider of market data cloud solutions
     - Interest rates
     - Bonds   
 
-####Data Access:  
+#### Data Access:  
 - As a member of FinTech Sandbox, Prophis has access to the following databases:
     - Xignite Global Master
     - Xignite Global Historical
@@ -93,7 +93,7 @@ Xignite, Inc. is a financial information provider of market data cloud solutions
      - Perl/SoapLite, PHP 5, Ruby
      - VB.NET, VB6, XSLT
 
-####Data Formats:
+#### Data Formats:
 - Xignite supports XML, CSV and JSON formats.
 
 
@@ -147,7 +147,7 @@ Do Not Have:
 * Country Exposure(s)
 * Currency Exposure(s)
 
-###https://www.xignite.com/product/us-etf-mutual-fund-market-data/
+### https://www.xignite.com/product/us-etf-mutual-fund-market-data/
 
 **See listfundfundamentals_20150210231715.csv for full list of available fields here
 * Expense Ratio

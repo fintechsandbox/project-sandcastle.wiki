@@ -9,7 +9,7 @@ Barchart is a financial technology firm focused on market data and trading solut
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to Barchart&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to Barchart?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to Barchart</a> ##
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -24,10 +24,10 @@ Barchart is a financial technology firm focused on market data and trading solut
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
 
-##Sandbox Member:##
+## Sandbox Member:
 * Data Provider Since: { provider_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|

@@ -9,7 +9,7 @@ Estimize is an open financial estimates platform which facilitates the aggregati
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to Estimize&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to Estimize?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to Estimize</a> ##
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -24,10 +24,10 @@ Estimize is an open financial estimates platform which facilitates the aggregati
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
 
-##Sandbox Member:##
+## Sandbox Member:
 * Data Provider Since: { provider_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
@@ -64,16 +64,16 @@ Below is a list of Products offered by this data provider.
 
 # OLD README.md #
 
-###Estimize    
+### Estimize    
 
-####Overview:  
+#### Overview:  
 Estimize is an open financial estimates platform which helps to aggregate fundamental estimates from buy-side, sell-side analysts, investors and students. Under the crowdsourcing system, 12,738 analysts are contributing.      
 
 Estimize generates the consensus earnings estimates from a community of its members. Its predictive analytics system also calculates the accuracy of individual estimates with confidence scores. Estimize is also part of BenZinga's Playground Datasets which serves as a platform for external and niche data providers.      
 
 Company website: [estimize.com](https://www.estimize.com)
 
-####Types of Featured Data:  
+#### Types of Featured Data:  
 - Equity (free-access):
 	- Earnings and revenue estimates
 	- Equities are categorized by sectors
@@ -84,7 +84,7 @@ Company website: [estimize.com](https://www.estimize.com)
 	- Equity and economics: Estimize estimates and Wall Street consensus in addition to the data available from free databases aforementioned.
 - Equity screener      
 
-####Review on Estimize:
+#### Review on Estimize:
 - Uncertainty of Estimize estimates
 	- Our analysis from Estimize has shown that the range of EPS forecasted is much larger compared to Wall Street consensus.
 	- More examples can be viewed [here](http://blog.estimize.com).                 
@@ -110,15 +110,15 @@ Company website: [estimize.com](https://www.estimize.com)
 
 - More white paper results can be viewed [here](https://www.estimize.com/api).
 
-####Data Access:  
+#### Data Access:  
 - APIs can be used to request the data.
 - API requests should be made to http://api.estimize.com/.
 - You must supply your API key in the HTTP header X"Estimize"Key.
 - More details can be requested [here](https://www.estimize.com/api).
 
-####Data Formats:  
+#### Data Formats:  
 -  Estimize supports the JSON format.  
 
-####Reference:  
+#### Reference:  
 - www.estimize.com
 - www.benzinga.com

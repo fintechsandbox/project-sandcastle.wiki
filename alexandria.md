@@ -9,7 +9,7 @@ Alexandria
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to { name }&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to { name }?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to { name }</a> ##
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -24,10 +24,10 @@ Alexandria
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
 
-##Sandbox Member:##
+## Sandbox Member:
 * Data Provider Since: { provider_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|

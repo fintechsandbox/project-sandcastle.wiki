@@ -9,7 +9,7 @@ Quandl is a Data Platform
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to Quandl&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to Quandl?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to Quandl</a> ##
 
-###Information###
+### Information
 
 | Contact | Details |
 | :-- | :-- |
@@ -24,10 +24,10 @@ Quandl is a Data Platform
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
 
-##Sandbox Member:##
+## Sandbox Member:
 * Data Provider Since: { provider_start_date }
 
-###Contact Information###
+### Contact Information
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
@@ -64,13 +64,13 @@ Below is a list of Products offered by this data provider.
 
 # OLD README.md #
 
-###Quandl    
+### Quandl    
 
-####Overview:####  
+#### Overview:
 Quandl offers a single point of access to external financial and economic databases. While most of them are free to use, the company charges a premium subscription to access all databases. Its Application Program Interface (API) integrates external databases into users' current workflow with an instant activation.
 Company website: [quandl.com](https://www.quandl.com)
 
-####Types of Featured Databases:  
+#### Types of Featured Databases:  
 - Worldwide datasets are available from organizations including exchanges, private firms, central banks, statistical agencies, international organizations and universities.  The financial data includes:
     - Equities
     - Fixed income and currencies  
@@ -83,7 +83,7 @@ Company website: [quandl.com](https://www.quandl.com)
     - There are limited amount of databases for non-equity asset classes
 
 
-####Data Access:  
+#### Data Access:  
 *  Data can be retrieved using API requests, provided users know the Quandl codes.
 * API requests:      
     * API keys should always be included.
@@ -97,7 +97,7 @@ Company website: [quandl.com](https://www.quandl.com)
     * Every database on Quandl has a unique string identifier called the database_code.
     * Every dataset on Quandl belongs to only one database. Hence, every dataset has a database_code and a dataset_code associated with it. Both of these are required to identify the dataset. The combination of database_code and dataset_code is called the Quandl code.
 
-####Data Formats:
+#### Data Formats:
 * CSV, JSON and XML:  
     * CSV requests will only return data.
     * Both JSON and XML will return data and parameters.
@@ -105,7 +105,7 @@ Company website: [quandl.com](https://www.quandl.com)
    * Data retrieval [methods and parameters](https://www.quandl.com/docs/api?json#datasets)    
    * [Quick start guide](https://www.quandl.com/blog/getting-started-with-the-quandl-api)   
 
-####Integration with Analytical Tools:  
+#### Integration with Analytical Tools:  
 * Up to 59 analytical tools are supported by Quandl to retrieve the financial data:
     * API, R, Python, Excel and Ruby.  
     * Eviews, Matlab, Stata, Mathematica, etc.
