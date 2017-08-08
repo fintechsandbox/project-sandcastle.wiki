@@ -5,7 +5,19 @@ EDGAR Online
 
 <a href="http://fintechsandbox.org/partner/edgar-online">Public Sandbox Description</a>
 
-For more than 18 years, EDGAR®Online has been a leader in helping professionals uncover intelligence from SEC filed financial disclosures, offering distribution of company data and public filings for equities, mutual funds, and other publicly traded assets through online subscriptions and data licenses. 
+For more than 18 years, EDGAR®Online has been a leader in helping professionals uncover intelligence from SEC filed financial disclosures, offering distribution of company data and public filings for equities, mutual funds, and other publicly traded assets through online subscriptions and data licenses.
+
+Our new DataFied API is advancing how financial data is consumed, delivered and analyzed and is transforming data points into constructive, valuable information. You can now access SEC filings through our API.
+
+ Configurable
+
+ Streamlined
+
+ Flexible
+
+ Efficient
+
+ Mobile Friendly 
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to EDGAR Online&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to EDGAR Online?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to EDGAR Online</a> ##
 
@@ -33,11 +45,27 @@ For more than 18 years, EDGAR®Online has been a leader in helping professionals
 |---------|------|------|---------------|----------|---------|-------|--------|
 | <img src="{ person1_image }" width="50px"> | { person1_name } | { person1_role } | { person1_email } | { person1_linkedin } | { person1_twitter } | { person1_slack } | { person1_skills } |
 
-# Products #
-Below is a list of Products offered by this data provider.
+# Available products #
 
-### Sample Product ###
-{ product1_description }
+## Fundamentals
+Includes primary financials, descriptive company details and ratios.
+
+http://www.edgar-online.com/DataFiedAPI.aspx
+
+## 13F Institutional Ownership Data
+Provides access to all securities and their fund owners.
+
+http://www.edgar-online.com/DataFiedAPI.aspx
+
+## Insider Trade Data
+Includes access to individuals and publicly traded securities with reported insider trade data.
+
+http://www.edgar-online.com/DataFiedAPI.aspx
+
+## SEC Filings
+ http://www.edgarexplorer.com/
+
+
 
 **Business Model Specs:**
 * Cost or Licensing Structures: { product1_costs }
