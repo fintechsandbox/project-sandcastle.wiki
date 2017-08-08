@@ -33,11 +33,12 @@ Plaid makes building financial technology simple by fixing the infrastructure of
 |---------|------|------|---------------|----------|---------|-------|--------|
 | <img src="{ person1_image }" width="50px"> | { person1_name } | { person1_role } | { person1_email } | { person1_linkedin } | { person1_twitter } | { person1_slack } | { person1_skills } |
 
-# Products #
-Below is a list of Products offered by this data provider.
+# Available products #
 
-### Sample Product ###
-{ product1_description }
+## Plaid banking API
+
+Every transaction tells a story.  Plaid Connect allows you to dig into the narrative by collecting transactional data from credit, debit, checking, savings, and more accounts in a clean, usable format.  We intelligently match the merchant name, category, location, and address of each purchase.
+
 
 **Business Model Specs:**
 * Cost or Licensing Structures: { product1_costs }
