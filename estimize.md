@@ -33,11 +33,17 @@ Estimize is an open financial estimates platform which facilitates the aggregati
 |---------|------|------|---------------|----------|---------|-------|--------|
 | <img src="{ person1_image }" width="50px"> | { person1_name } | { person1_role } | { person1_email } | { person1_linkedin } | { person1_twitter } | { person1_slack } | { person1_skills } |
 
-# Products #
-Below is a list of Products offered by this data provider.
+# Available products #
 
-### Sample Product ###
-{ product1_description }
+## Estimize API
+Integrate Estimize data into your financial models. Programmatically. Real-time.
+
+Top investment professionals around the globe use the Estimize earnings data set to benchmark their expectations against their peers, manage risk, and find alpha producing opportunities.
+
+Estimize now also serves Economic Indicator data, providing the most up-to-date economic expectations data for Commodities, Employment, Prices, Production, Housing, and more.
+
+Our API returns data in an easy-to-use JSON format, powering your models with expectations updated with live market information. We offer individual licenses on a per-seat basis, and licenses for institutions on a desk-by-desk or firm-wide.
+
 
 **Business Model Specs:**
 * Cost or Licensing Structures: { product1_costs }
