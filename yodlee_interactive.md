@@ -5,7 +5,14 @@ Yodlee Interactive
 
 <a href="http://fintechsandbox.org/partner/yodlee-interactive">Public Sandbox Description</a>
 
-About Yodlee
+
+## About Yodlee
+
+Yodlee® (NASDAQ: YDLE) is a leading technology and applications platform powering dynamic, cloud-based innovation for digital financial services. More than 750 companies in over 16 countries, including 9 of the 15 largest U.S. banks and hundreds of Internet services companies, subscribe to the Yodlee platform to power personalized financial apps and services for millions of consumers. Yodlee solutions help transform the speed and delivery of financial innovation, improve digital customer experiences, and deepen customer engagement.
+
+## About Yodlee Interactive
+
+Yodlee Interactive is focused on making the Yodlee platform available everywhere that value can be created by entrepreneurs, partners, and developers to build digital financial apps and services. As the architects of a new digital ecosystem, Yodlee Interactive optimizes the wisdom of the financial technology crowd to create, catalyze, and distribute innovations faster through an open and secure data API. Used by hundreds of companies, both small and large, Yodlee Interactive is the horsepower behind today’s coolest and most personalized digital experiences. 
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to Yodlee Interactive&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to Yodlee Interactive?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to Yodlee Interactive</a> ##
 
@@ -33,11 +40,17 @@ About Yodlee
 |---------|------|------|---------------|----------|---------|-------|--------|
 | <img src="{ person1_image }" width="50px"> | { person1_name } | { person1_role } | { person1_email } | { person1_linkedin } | { person1_twitter } | { person1_slack } | { person1_skills } |
 
-# Products #
-Below is a list of Products offered by this data provider.
+# Available products #
 
-### Sample Product ###
-{ product1_description }
+## Aggregation API
+Yodlee Interactive Aggregation API is designed for clients who need permission-based access and bank-level security to access their customers’ bank, credit card, investment, and loan accounts.
+
+http://interactive.yodlee.com/products/aggregation-api
+
+## IAV API
+With the Instant Account Verification API, clients can confirm the ownership of the account, verify the owner’s identity and the account balance and more. Today, Yodlee verifies more than 35,000 accounts each day, enabling fast digital transactions while reducing your risk.
+
+http://interactive.yodlee.com/products/iav-api
 
 **Business Model Specs:**
 * Cost or Licensing Structures: { product1_costs }
@@ -56,13 +69,7 @@ Below is a list of Products offered by this data provider.
 
 # Reviews #
 
-### { review1_sandbox_member }: { review1_date } ###
-{ review1_text }
-
-### { review2_sandbox_member }: { review2_date } ###
-{ review2_text }
-
-# AlphaPack initial yodlee
+## AlphaPack initial yodlee
 
 We're using Yodlee Interactive's Aggregation API. It comes in both SOAP and REST API formats. We use REST. See their [REST Quick Start Guide](https://developer.yodlee.com/Aggregation_API/Aggregation_Quickstart/Aggregation_REST_Quick_Start_Guide).
 
