@@ -33,11 +33,19 @@ With Best Credit Data's Municipal Bond Pricing Service and Corporate Bond Pricin
 |---------|------|------|---------------|----------|---------|-------|--------|
 | <img src="{ person1_image }" width="50px"> | { person1_name } | { person1_role } | { person1_email } | { person1_linkedin } | { person1_twitter } | { person1_slack } | { person1_skills } |
 
-# Products #
-Below is a list of Products offered by this data provider.
+# Available products #
 
-### Sample Product ###
-{ product1_description }
+## Municipal Bond Pricing Feed Service (Daily Feed and/or Historical Feed)
+Coverage of over 1.25 Million US Municipal Bonds 
+Daily End of Day Pricing Feed of select bonds or entire database
+8 Years of daily history
+Some of the data items available include: Price, Bond Type, Callable Flag, Puttable Flag, Country Code/ Description, Coupon, Coupon Class/ Frequency/ Pay Date/ Type, Currency Code, Security Code, Database Symbol, Day Count, Description, First Coupon Date, Issue Date/ Details, Issuer/ EDI Code, Maturity Date, Original Amount Issued, Perpetual Flag, Portfolio Date, Sedol Code, etc. 
+
+## Corporate Bond Pricing Feed Service (Daily Feed and/or Historical Feed)
+Coverage of over 30,000 US Corporate Bonds
+Daily End of Day Pricing Feed of select bonds or entire database
+7 Years of daily history
+Some of the data items available include: Price, Bond Type, Callable Flag, Puttable Flag, Country Code/ Description, Coupon, Coupon Class/ Frequency/ Pay Date/ Type, Currency Code, Security Code, Database Symbol, Day Count, Description, First Coupon Date, Issue Date/ Details, Issuer/ EDI Code, Maturity Date, Original Amount Issued, Perpetual Flag, Portfolio Date, Sedol Code, etc. 
 
 **Business Model Specs:**
 * Cost or Licensing Structures: { product1_costs }
