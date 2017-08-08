@@ -33,11 +33,15 @@ Quovo is a data platform providing insights and connectivity for millions of fin
 |---------|------|------|---------------|----------|---------|-------|--------|
 | <img src="{ person1_image }" width="50px"> | { person1_name } | { person1_role } | { person1_email } | { person1_linkedin } | { person1_twitter } | { person1_slack } | { person1_skills } |
 
-# Products #
-Below is a list of Products offered by this data provider.
+# Available products #
 
-### Sample Product ###
-{ product1_description }
+## Account Aggregation API
+Account aggregation from thousands of institutions for banks, credit cards, mortgages, investments, loans and more. A full 360 degree picture of personal finance and wealth.
+
+The industry’s most powerful and accurate aggregation for investment accounts, getting years of transactions and leveraging cutting-edge algorithms to verify, validate and reconcile complicated portfolio data.
+
+Built on a flexible, 21st century tech stack that allows unprecedented depth and reliability of data, supporting complex login measures and changes on the part of end-institutions.
+
 
 **Business Model Specs:**
 * Cost or Licensing Structures: { product1_costs }
