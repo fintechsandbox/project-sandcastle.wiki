@@ -7,6 +7,7 @@ S&P Global Market Intelligence
 
 Accelerate your potential and innovate with diverse data sets.
 
+
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to S&P Global Market Intelligence&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to S&P Global Market Intelligence?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to S&P Global Market Intelligence</a> ##
 
 ### Information
