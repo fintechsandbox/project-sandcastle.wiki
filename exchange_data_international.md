@@ -281,6 +281,9 @@ Choose to receive end of day pricing/closing pricing data by country, region or 
 http://www.exchange-data.com/pricing- data/security-closing- prices.php#service
 
 Get fast answers to closing pricing questions. A 24-hour support line is available to you Monday through to Friday.
+
+
+
 **Business Model Specs:**
 * Cost or Licensing Structures: { product1_costs }
 
