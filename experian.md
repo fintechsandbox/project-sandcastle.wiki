@@ -7,6 +7,8 @@ Experian
 
 Experian Business Information Services is a leader in providing data and predictive insights to organizations, helping them mitigate risk and improve profitability. The company’s business database provides comprehensive, third-party-verified information on 99.9 percent of all U.S. companies, with the industry’s most extensive data on the broad spectrum of small and midsize businesses.
 
+By leveraging state-of-the-art technology and superior data compilation techniques, Experian is able to provide market-leading tools, such as BusinessIQSM, that assist clients in making real-time decisions, processing new applications, managing customer relationships and collecting on delinquent accounts
+
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to Experian&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to Experian?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to Experian</a> ##
 
 ### Information
@@ -33,8 +35,14 @@ Experian Business Information Services is a leader in providing data and predict
 |---------|------|------|---------------|----------|---------|-------|--------|
 | <img src="{ person1_image }" width="50px"> | { person1_name } | { person1_role } | { person1_email } | { person1_linkedin } | { person1_twitter } | { person1_slack } | { person1_skills } |
 
-# Products #
-Below is a list of Products offered by this data provider.
+# Available products #
+
+## Dynamic AccessTM
+Dynamic Access ( http://www.experian.com/business-information/dynamic-access.html ) allows clients to leverage Experian’s commercial and guarantor intelligence from the comfort of your own business management software system. Reduce out-of-pocket costs and save time by choosing as much or as little data as you desire, with no filters, directly from BizSourceSM, Experian’s state-of-the-art commercial repository.
+
+You can receive only the data you need in real time via an XML interface directly to your Enterprise Resource Planning (ERP) or Customer Relationship Management (CRM) system to more efficiently enhance visibility and improve analytics.
+
+Through Dynamic Access users can receive all the data fields from our most complete report, the Premier Profile (http://www.experian.com/assets/business-information/brochures/businessiq-premier-profile-ps.pdf ). These fields are bundled into data segments to allow clients the flexibility of receiving just the elements they want. 
 
 ### Sample Product ###
 { product1_description }
