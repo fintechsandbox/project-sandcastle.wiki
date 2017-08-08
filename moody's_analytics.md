@@ -33,11 +33,18 @@ Moody’s Analytics helps capital markets and risk management professionals worl
 |---------|------|------|---------------|----------|---------|-------|--------|
 | <img src="{ person1_image }" width="50px"> | { person1_name } | { person1_role } | { person1_email } | { person1_linkedin } | { person1_twitter } | { person1_slack } | { person1_skills } |
 
-# Products #
-Below is a list of Products offered by this data provider.
+# Available products #
 
-### Sample Product ###
-{ product1_description }
+## CreditEdge®
+The CreditEdge® model enables firms to manage the credit risk of a portfolio of listed firms, bonds, and sovereigns globally. It combines the industry’s most accurate probability of default model with cutting-edge analytics to deliver diverse tools that can meet many business needs. FinTech Sandbox residents can use the CreditEdge model to test credit default risk and value global debt instruments.
+
+## Moody’s Market Implied Ratings (MIR®)
+Moody’s MIR platform provides credit risk and relative value signals from four sources: corporate bonds, credit default swaps, equity markets, and ratings from Moody’s Investors Service (MIS). The MIR platform presents differences in opinion about company credit risk and relative value for 4,000 MIS-rated firms and 11,000 MIS-rated securities globally. Sandbox startups will have access to the MIR platform’s entire database or a subset of the data for custom analysis via the MIR platform’s Bulk Data Downloads.
+
+## Ratings Delivery Service
+Moody’s Ratings Delivery Service (RDS) is a family of solutions covering all current Moody's Investors Service issuer and issuer-related ratings. RDS offers Sandbox residents the convenience, speed, and accuracy of a direct ratings feed to their databases, and matching with industry standard identifiers.
+
+
 
 **Business Model Specs:**
 * Cost or Licensing Structures: { product1_costs }
