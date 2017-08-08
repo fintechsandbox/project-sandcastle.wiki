@@ -33,11 +33,15 @@ StockTwits is the largest social network for investors and traders to contribute
 |---------|------|------|---------------|----------|---------|-------|--------|
 | <img src="{ person1_image }" width="50px"> | { person1_name } | { person1_role } | { person1_email } | { person1_linkedin } | { person1_twitter } | { person1_slack } | { person1_skills } |
 
-# Products #
-Below is a list of Products offered by this data provider.
+# Available products #
 
-### Sample Product ###
-{ product1_description }
+## StockTwits Firehose
+The low latency, live feed of ALL messages posted to StockTwits, pushed chronologically into a single endpoint. 
+
+## StockTwits API
+A restful API providing limited or full call access to specific $TICKER stream content.
+
+
 
 **Business Model Specs:**
 * Cost or Licensing Structures: { product1_costs }
