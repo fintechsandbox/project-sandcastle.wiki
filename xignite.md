@@ -33,8 +33,56 @@ Xignite, Inc. is the leading provider of market data cloud solutions.  Xignite 
 |---------|------|------|---------------|----------|---------|-------|--------|
 | <img src="{ person1_image }" width="50px"> | { person1_name } | { person1_role } | { person1_email } | { person1_linkedin } | { person1_twitter } | { person1_slack } | { person1_skills } |
 
-# Products #
-Below is a list of Products offered by this data provider.
+
+# Available products #
+
+## XigniteEdgar
+Xignite Edgar provides filing information available from the U.S. SEC’s Edgar database.  This lets you query filing information for a company and easily get access to a company’s financial information by reviewing registration statements, prospectuses and periodic reports filed on Forms 10-K and 10-Q. XigniteEdgar does not let you access or parse the content of the filings but lets you query filings by type and date.  Xignite extracts this data directly and in real-time from the SEC’s Edgar database.
+
+## XigniteGlobalCurrencies
+This forex rates API offers real time and historical quotes for currency exchange rates (FX).  It provides support for more than 170 currencies and over 29,000 currencies pairs.
+
+## XigniteGlobalFundamentals
+This API provides stock fundamental data for active companies in more than 40 global markets.  The service delivers more than 10 current fundamental data points per company.  This stock fundamental data API is ideal for stock market data research, stock analysis, creating historical stock charts, recommendation engines, and finance and investment websites and mobile apps.
+
+## XigniteGlobalHistorical
+This API offers historical prices for equities trading on more than 50 global exchanges. In addition to closing prices, the API supports open, high, low, volume other market statistics going back to 1/1/2000 for most exchanges.  The API also provides corporate actions such as stock and cash dividends and allows the user to request split and dividend adjusted prices.
+
+## XigniteGlobalMaster
+This API offers security master data for a wide range of exchange-traded instruments including equities, exchange traded funds (ETFs), depository receipts, derivatives, bonds, money market funds, U.S. mutual funds and other structured products.  With a broad coverage spanning more than 200 global markets, this API provides issuer, instrument and security level information for more than 1.5 million active instruments.
+
+## XigniteGlobalMetals
+This API offers real time prices and quotes for metals including Gold, Silver, Palladium, Platinum and other base metals.  In addition to real time precious metals prices, the service provides daily London Fixing prices, gold coin prices, and delayed NYMEX and COMEX Future precious metal prices as well as historical precious metal prices, charts and metal news.
+
+## XigniteGlobalQuotes
+This API offers real-time quotes for equities trading for U.S. and international exchanges.  In addition to stock quote (bid/ask) data, the API also provides intraday tick data, volume and time weighted average prices and other market statistics including open, high, low, close, and other data for active equities, depository receipts and ETFs.
+
+## XigniteHoldings
+This API provides institutional holdings information of US equities and US institutional investment managers.  The data is based on quarterly 13F, 13G and 13D filings made with Securities and Exchange Commission (SEC) by investment managers.
+
+## XigniteInsider
+This API provides real-time data for corporate insider transactions filed with the SEC for U.S. public companies.  The US SEC requires corporate insiders, meaning a company's officers and directors, and any beneficial owners of more than ten percent of a class of the company's equity securities, file with the SEC a statement of ownership regarding those securities.  XigniteInsider provides corporate insider transactions, value of current ownerships, changes in ownerships and detailed transaction history in a company's securities by corporate insiders.  With XigniteInsider, you can get all the up-to-date corporate insider transaction and ownership filings fully integrated into your applications, giving you instant access to market information to automate your critical business processes.
+
+## XigniteInterBanks
+This API offers real-time and historical interbank offered and deposit rates for most of the world’s countries and currencies including the delayed values for the British Bankers Association LIBOR.  Xignite collects and curates this data from global central bank and other sources.  XigniteInterBanks is the most comprehensive and accurate source of global interbank offered and deposit in the industry.
+
+## XigniteLogos
+This API offers company logos for about 70% percent of US listed companies.
+
+## XigniteMoneyMarkets
+This API offers real-time and historical US Treasury and LIBOR-based swap and forward rates.  The US Treasury rates data provides real-time treasury prices and yields for various maturities of T-Bills, T-Notes and T-bonds.  Swap rates data include rate quotes and yields for OTC LIBOR-based interest rate swaps in many traded currencies as well as swaption data.  You can also use API to chart US Treasury rates and swap yield curves for easy viewing and comparisons.
+
+## XigniteRates
+This API offers current and historical benchmark interest rates from global financial markets in the U.S., Europe, Canada and Asia.  XigniteRates provides interest rates data for over 600 treasury, money market and private capital market instruments or benchmarks.  Key interest rates include LIBOR rates, U.S. H.15 rates, state rates, and Canadian treasury rates.
+
+## XigniteGlobalCurrenciesFile
+XigniteGlobalCurrenciesFile offers daily forex rates for over 150 currencies including all majors.  Files are available for every hour starting 00:00 UTC and can be used for up-to-the-hour currency conversion rates in portfolio accounting applications, stock analysis tools such as Matlab and R, and other applications that use or display currency data.
+
+## XigniteGlobalFundamentalsFile
+XigniteGlobalFundamentalsFile offers daily updates for company fundamental for global companies.  Company fundamental data can be used in portfolio accounting applications, stock analysis tools such as Matlab and R, and other applications that use or display fundamental data.
+
+## XigniteGlobalHistoricalFile
+Provides daily open, high, low, close prices and trading volume of all the instruments trading on global exchanges. Except XJSE, XNZE.
 
 ### Sample Product ###
 { product1_description }
