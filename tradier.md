@@ -7,6 +7,8 @@ Tradier
 
 Tradier’s open platform lets self-directed traders choose their own trading experience and makes it easy for developers to enhance and explore new capabilities. We’ve created a dynamic toolbox of REST-based APIs designed to empower developers to build engaging new trading experiences for investors. Our technology and competitive trading prices are designed to connect traders and developers and create a feedback loop of continued innovation.
 
+Tradier is dedicated to helping its partners succeed. All of our APIs and data are available at no cost to the business. We also provide support throughout the entire development stage and will help launch your product to the world by offering co-marketing and incentive programs.
+
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to Tradier&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to Tradier?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to Tradier</a> ##
 
 ### Information
@@ -33,8 +35,28 @@ Tradier’s open platform lets self-directed traders choose their own trading ex
 |---------|------|------|---------------|----------|---------|-------|--------|
 | <img src="{ person1_image }" width="50px"> | { person1_name } | { person1_role } | { person1_email } | { person1_linkedin } | { person1_twitter } | { person1_slack } | { person1_skills } |
 
-# Products #
-Below is a list of Products offered by this data provider.
+# Available products #
+
+## Trading
+Execute simple and complex equity and option orders in an easy to use trading interface. Simple request payloads using form parameters, eliminating the need for complex XML.  We offer two methods to introduce trading to your customers:
+
+REST-based Trading APIs – for more information on how to add trading functionality to your application, please visit: "Getting Started with Trading APIs" -> https://developer.tradier.com/documentation/trading/getting-started
+
+Tradier Tradelink – add trading to your application without any coding - simply build a URL with the trade details and pre-populate a trade ticket on Tradier Brokerage.  For more information about Tradelink, please visit: https://developer.tradier.com/documentation/overview/trade-link
+
+ 
+
+## Account Services
+You can fetch balances, positions, activity, orders using a user or account number.
+
+## Market Data
+Market data delivered in real-time through HTTP request/response. This includes equity and option quotes, chains, expirations, strikes, time and sales, historical and streaming.
+
+## Marketing
+We’ll work with you to engage our customers with your product and incentivize investors to check out what you offer.
+
+## Support
+Acclaimed brokerage and development support during your integration and beyond. We’re here to make you successful.
 
 ### Sample Product ###
 { product1_description }
