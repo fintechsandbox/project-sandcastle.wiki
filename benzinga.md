@@ -5,7 +5,13 @@ Benzinga
 
 <a href="http://fintechsandbox.org/partner/benzinga">Public Sandbox Description</a>
 
+Benzinga is a full-service news and media company offering investors unmatched market intelligence. With expertise in breaking news and accurate financial data, Benzinga covers all aspects of financial markets spanning from corporate actions to economics to politics.
 
+Benzinga Cloud is a suite of financial and corporate data services provided by two teams:
+
+· Financial News Analysts carefully monitoring the US equity markets to curate timely and actionable newswires.
+
+· Data Analysts providing the most accurate corporate and economic data in the industry.
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to Benzinga&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to Benzinga?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to Benzinga</a> ##
 
@@ -33,8 +39,21 @@ Benzinga
 |---------|------|------|---------------|----------|---------|-------|--------|
 | <img src="{ person1_image }" width="50px"> | { person1_name } | { person1_role } | { person1_email } | { person1_linkedin } | { person1_twitter } | { person1_slack } | { person1_skills } |
 
-# Products #
-Below is a list of Products offered by this data provider.
+# Available products #
+
+## Actionable Newswire ##
+Corporate Wire, Commodity Wire, Futures Wire, FX Wire, Macro Wire, Trading Ideas, Market Updates, Audio Squawk, and Press Releases
+
+## Accurate Datasets:
+EPS & Revenue, Future Earnings Dates, Guidance, Conference Calls, Dividends, Analyst Ratings, IPO Calendar, Retail Sales, Stock Splits, Fundamentals, Market Data, and Corporate Logos
+
+## Unique & Niche Data:
+Benzinga Cloud Playground makes it easier for up-and-coming, niche data providers to offer their proprietary third-party services to the broader market. At Benzinga, we are constantly evaluating and vetting cutting edge datasets and making them available to our partners at a substantial discount.
+
+## What we do
+E-brokerages like TD Ameritrade and TradeStation depend on Benzinga to provide their clients with breaking news, actionable trading ideas, and data. Benzinga’s idea and commentary stories engage users and encourage clients to trade more often in their accounts.
+
+Benzinga offers various financial tools for your website or platform. These tools include, but are not limited to, a real-time newsfeed, a financial calendar suite, data, white labeled newsletters and more. 
 
 ### Sample Product ###
 { product1_description }
