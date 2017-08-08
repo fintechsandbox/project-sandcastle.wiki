@@ -33,11 +33,15 @@ TagniFi is bringing financial data into the modern age with affordable subscript
 |---------|------|------|---------------|----------|---------|-------|--------|
 | <img src="{ person1_image }" width="50px"> | { person1_name } | { person1_role } | { person1_email } | { person1_linkedin } | { person1_twitter } | { person1_slack } | { person1_skills } |
 
-# Products #
-Below is a list of Products offered by this data provider.
+# Available products #
 
-### Sample Product ###
-{ product1_description }
+## TagniFi Fundamentals
+Our flagship dataset, TagniFi Fundamentals contains standardized financial statement data from the balance sheet, income statement and cash flow statement. This dataset is point-in-time capable for back-testing. It is also fully-auditable with as-reported detail and links to the source filing.
+
+## TagniFi Markets
+Retrieve end-of day market data into your own application via API. Free daily market data is available back to 2008. Data points include open, high, low, close and volume for all listed and OTC equities.
+
+
 
 **Business Model Specs:**
 * Cost or Licensing Structures: { product1_costs }
