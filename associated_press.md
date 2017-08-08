@@ -33,11 +33,17 @@ The Associated Press is the world’s largest news company with over 2000 report
 |---------|------|------|---------------|----------|---------|-------|--------|
 | <img src="{ person1_image }" width="50px"> | { person1_name } | { person1_role } | { person1_email } | { person1_linkedin } | { person1_twitter } | { person1_slack } | { person1_skills } |
 
-# Products #
-Below is a list of Products offered by this data provider.
+# Available products #
 
-### Sample Product ###
-{ product1_description }
+## AP English News Archive
+AP has a deep archive of fully classified news for use in machine learning and backtesting. FinTech Sandbox companies can work with a one year block of AP archive.
+
+http://www.ap.org/products-services/overview
+
+## AP Financial News (APFN)
+APFN provides hundreds of business, political and other news stories daily that inform and influence business. APFN offers the stories with full and rich metadata values focused on subject, tickers, industries, geography and entities.
+
+http://www.ap.org/products-services/financial-services
 
 **Business Model Specs:**
 * Cost or Licensing Structures: { product1_costs }
