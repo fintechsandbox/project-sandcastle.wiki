@@ -62,7 +62,6 @@ Below is a list of Products offered by this data provider.
 ### { review2_sandbox_member }: { review2_date } ###
 { review2_text }
 
-# OLD README.md #
 # Elsen's Experience
 Thompson Reuters provides access to thousands of fundamental data points from the three main financial statements and beyond. Information includes typical standardized financial data such as earnings, dividends, and margins, but also contains sector specific data such as business and geographic segments, operating information (business intelligence), and major customers. TR prefers to deliver their data through an online SOAP-based API or XML structured files via FTP.
 

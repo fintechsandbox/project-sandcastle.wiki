@@ -62,7 +62,6 @@ Below is a list of Products offered by this data provider.
 ### { review2_sandbox_member }: { review2_date } ###
 { review2_text }
 
-# OLD README.md #
 # AlphaPack initial yodlee
 
 We're using Yodlee Interactive's Aggregation API. It comes in both SOAP and REST API formats. We use REST. See their [REST Quick Start Guide](https://developer.yodlee.com/Aggregation_API/Aggregation_Quickstart/Aggregation_REST_Quick_Start_Guide).

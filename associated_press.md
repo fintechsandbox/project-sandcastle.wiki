@@ -24,7 +24,7 @@ The Associated Press is the world’s largest news company with over 2000 report
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
 
-##S andbox Member:
+##Sandbox Member:
 * Data Provider Since: { provider_start_date }
 
 ### Contact Information

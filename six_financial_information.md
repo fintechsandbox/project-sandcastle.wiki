@@ -62,8 +62,6 @@ Below is a list of Products offered by this data provider.
 ### { review2_sandbox_member }: { review2_date } ###
 { review2_text }
 
-# Old README.md #
-### SIX    
 
 #### Overview:
 SIX Financial Information maintains a real-time database of financial data supplied from 1,500 global securities exchanges, institutional contributors and proprietary sources. SIX’s market data service is accessible via consolidated feeds, mobile platforms or desktop display terminals.       

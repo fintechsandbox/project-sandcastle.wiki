@@ -61,9 +61,7 @@ Below is a list of Products offered by this data provider.
 
 ### { review2_sandbox_member }: { review2_date } ###
 { review2_text }
-
-# OLD README.md #
-### Intrinio    
+ 
 
 #### Overview:  
 Intrinio offers a breadth of investment-grade financial databases ranging from stock prices and economic data to fundamentals and valuations. Over 8000 securities over the US exchanges are available.       

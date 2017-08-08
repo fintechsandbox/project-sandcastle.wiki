@@ -61,10 +61,7 @@ Below is a list of Products offered by this data provider.
 
 ### { review2_sandbox_member }: { review2_date } ###
 { review2_text }
-
-# OLD README.md #
-
-### Quandl    
+   
 
 #### Overview:
 Quandl offers a single point of access to external financial and economic databases. While most of them are free to use, the company charges a premium subscription to access all databases. Its Application Program Interface (API) integrates external databases into users' current workflow with an instant activation.

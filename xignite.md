@@ -63,10 +63,6 @@ Below is a list of Products offered by this data provider.
 { review2_text }
 
 
-# OLD README.md #
-
-### Xignite    
-
 #### Overview:  
 Xignite, Inc. is a financial information provider of market data cloud solutions. Their databases provide fundamental, end-of-day and real-time data. The company makes sourcing and integrating real-time and reference market data into apps and devices. Company website: [www.xignite.com](http://www.xignite.com)
 

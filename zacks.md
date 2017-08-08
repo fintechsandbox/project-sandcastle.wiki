@@ -62,8 +62,6 @@ Below is a list of Products offered by this data provider.
 ### { review2_sandbox_member }: { review2_date } ###
 { review2_text }
 
-# Old README.md #
-### Zacks
 #### Overview:  
 Zacks offers extensive datasets with access to over 25 years of 16,000+ active and inactive US and Canada traded stocks. Zacks produces data in the areas of company financial statements, consensus earnings estimates, sales estimates, target prices, analyst ratings, splits and dividends.   
 Company website: [zacksdata.com](http://www.zacksdata.com/).

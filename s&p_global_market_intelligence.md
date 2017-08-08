@@ -62,8 +62,7 @@ Below is a list of Products offered by this data provider.
 ### { review2_sandbox_member }: { review2_date } ###
 { review2_text }
 
-# OLD README.md #
-### S&P Capital IQ    
+  
 #### Overview:
 S&P Capital IQ is an industry-leading provider for financial data and research. The company has a global coverage for both public and private markets, supplying fundamentals and market data tailored for clients. Either real-time or end-of-day data can be retrieved for equities, fixed income, derivatives and credit products. A list of packages suitable for portfolio managers can be viewed [here](http://www.spcapitaliq.com/our-capabilities/our-capabilities.html#).
 

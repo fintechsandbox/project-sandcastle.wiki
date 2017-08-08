@@ -62,10 +62,6 @@ Below is a list of Products offered by this data provider.
 ### { review2_sandbox_member }: { review2_date } ###
 { review2_text }
 
-# OLD README.md #
-
-### FactSet
-
 
 #### Overview:  
 With thousands of FactSet-sourced and third-party databases integrated in one flexible analytics platform, FactSet offers industry-leading data solutions that range from real-time data to historical information from many global asset classes.   

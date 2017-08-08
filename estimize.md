@@ -61,10 +61,7 @@ Below is a list of Products offered by this data provider.
 
 ### { review2_sandbox_member }: { review2_date } ###
 { review2_text }
-
-# OLD README.md #
-
-### Estimize    
+  
 
 #### Overview:  
 Estimize is an open financial estimates platform which helps to aggregate fundamental estimates from buy-side, sell-side analysts, investors and students. Under the crowdsourcing system, 12,738 analysts are contributing.      

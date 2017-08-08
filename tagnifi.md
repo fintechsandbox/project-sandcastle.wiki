@@ -62,9 +62,6 @@ Below is a list of Products offered by this data provider.
 ### { review2_sandbox_member }: { review2_date } ###
 { review2_text }
 
-# OLD README.md #
-
-### TagniFi    
 
 #### Overview:  
 TagniFi offers financial solutions of fundamental and end-of-day market datasets, including company valuations for the purpose of portfolio analysis and financial modelling. While the data can be requested using APIs, its system can also be integrated into existing models and are supported by Excel add-ins. Company website: [tagnifi.com](https://www.tagnifi.com)

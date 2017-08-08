@@ -62,10 +62,6 @@ Below is a list of Products offered by this data provider.
 ### { review2_sandbox_member }: { review2_date } ###
 { review2_text }
 
-# OLD README.md #
-
-### StockTwits    
-
 #### Overview:  
 StockTwits is a financial communication platform mainly for equity investors.  Users can use the analysis of online discussion on stocks to make investment decisions. More than 300,000 investors and public companies use StockTwits, producing an online audience of over 40 million. In addition, StockTwits has a channel for institutional users to send out their messages out broadly.         
 Company website: [stocktwits.com](https://www.stocktwits.com)

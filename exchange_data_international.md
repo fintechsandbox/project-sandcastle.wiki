@@ -62,9 +62,7 @@ Below is a list of Products offered by this data provider.
 ### { review2_sandbox_member }: { review2_date } ###
 { review2_text }
 
-# OLD README.md #
 
-### Exchange Data International (EDI)
 #### Overview
 Exchange Data International Limited (EDI) is a provider of pricing and reference data based in London. It provides data reference services to financial and investment communities worldwide, particularly in the United States & UK.
 

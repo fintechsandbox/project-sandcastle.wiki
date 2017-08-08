@@ -61,9 +61,7 @@ Below is a list of Products offered by this data provider.
 
 ### { review2_sandbox_member }: { review2_date } ###
 { review2_text }
-
-# OLD README.md #
-### CME    
+ 
 
 #### Overview:  
 CME provides detailed information for all of its trading contracts. Historical, end-of-day and real-time datasets are available since the start date of the products. The company also charges subscriptions for E-quotes, regulatory reporting and repository.     

@@ -5,7 +5,7 @@ Benzinga
 
 <a href="http://fintechsandbox.org/partner/benzinga">Public Sandbox Description</a>
 
-Who we are
+
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to Benzinga&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to Benzinga?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to Benzinga</a> ##
 
@@ -62,8 +62,6 @@ Below is a list of Products offered by this data provider.
 ### { review2_sandbox_member }: { review2_date } ###
 { review2_text }
 
-# OLD README.md #
-### BenZinga    
 
 #### Overview:
 BenZinga databases mainly cover the US market. It offers online financial news and end-of-day pricing of the markets, including the US fundamental data and dividend information.               
