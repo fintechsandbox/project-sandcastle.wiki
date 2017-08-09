@@ -19,9 +19,9 @@ Thomson Reuters understands your need to get the content, data, and access to in
 
 | Social Media |
 | --- |
-| <a href="https://twitter.com/thomsonreuters"><img src="images/icons/twitter.png" width="50px"></img>https://twitter.com/thomsonreuters</a> |
-| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
-| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
+| <a href="https://twitter.com/thomsonreuters"><img src="images/icons/twitter.png" width="50px"></img></a> |
+| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img></a> |
+| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img></a> |
 
 
 ## Sandbox Member:
