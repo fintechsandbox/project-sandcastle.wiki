@@ -25,15 +25,15 @@ Our new DataFied API is advancing how financial data is consumed, delivered and 
 
 | Contact | Details |
 | :-- | :-- |
-| <a href="mailto:{ email }"><img src="images/icons/email.png" width="50px"></img>{ email }</a> | <a href="https://www.linkedin.com/company/28299?trk=tyah&amp%3BtrkInfo=clickedVertical%3Acompany%2CclickedEntityId%3A28299%2Cidx%3A2-1-2%2CtarId%3A1461002201316%2Ctas%3Aedgar%20online"><img src="images/icons/linkedin.png" width="50px"></img>https://www.linkedin.com/company/28299?trk=tyah&amp%3BtrkInfo=clickedVertical%3Acompany%2CclickedEntityId%3A28299%2Cidx%3A2-1-2%2CtarId%3A1461002201316%2Ctas%3Aedgar%20online</a> |
-| <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a> |
-| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a> |
+| <a href="mailto:{ email }"><img src="images/icons/email.png" width="50px"></img></a> | <a href="https://www.linkedin.com/company/28299?trk=tyah&amp%3BtrkInfo=clickedVertical%3Acompany%2CclickedEntityId%3A28299%2Cidx%3A2-1-2%2CtarId%3A1461002201316%2Ctas%3Aedgar%20online"><img src="images/icons/linkedin.png" width="50px"></img></a> |
+| <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img></a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img></a> |
+| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img></a> |
 
 | Social Media |
 | --- |
-| <a href="https://twitter.com/EDGAR_Online"><img src="images/icons/twitter.png" width="50px"></img>https://twitter.com/EDGAR_Online</a> |
-| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
-| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
+| <a href="https://twitter.com/EDGAR_Online"><img src="images/icons/twitter.png" width="50px"></img></a> |
+| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img></a> |
+| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img></a> |
 
 
 ## Sandbox Member:
