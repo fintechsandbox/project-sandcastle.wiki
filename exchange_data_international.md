@@ -29,15 +29,15 @@ Due to its detailed knowledge and experience, EDI also enables its clients to cu
 
 | Contact | Details |
 | :-- | :-- |
-| <a href="mailto:info@exchange-data.com"><img src="images/icons/email.png" width="50px"></img>info@exchange-data.com</a> | <a href="https://www.linkedin.com/company/exchange-data-international"><img src="images/icons/linkedin.png" width="50px"></img>https://www.linkedin.com/company/exchange-data-international</a> |
-| <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a> |
-| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a> |
+| <a href="mailto:info@exchange-data.com"><img src="images/icons/email.png" width="50px"></img></a> | <a href="https://www.linkedin.com/company/exchange-data-international"><img src="images/icons/linkedin.png" width="50px"></img></a> |
+| <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img></a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img></a> |
+| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img></a> |
 
 | Social Media |
 | --- |
-| <a href="https://twitter.com/ExchangeData?lang=en"><img src="images/icons/twitter.png" width="50px"></img>https://twitter.com/ExchangeData?lang=en</a> |
-| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
-| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
+| <a href="https://twitter.com/ExchangeData?lang=en"><img src="images/icons/twitter.png" width="50px"></img></a> |
+| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img></a> |
+| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img></a> |
 
 
 ## Sandbox Member:
