@@ -13,9 +13,9 @@ With Best Credit Data's Municipal Bond Pricing Service and Corporate Bond Pricin
 
 | Contact | Details |
 | :-- | :-- |
-| <a href="mailto:jimmy@bestcreditanalysis.com"><img src="images/icons/email.png" width="50px"></img>jimmy@bestcreditanalysis.com</a> | <a href="https://www.linkedin.com/company/best-credit-analysis-llc"><img src="images/icons/linkedin.png" width="50px"></img>https://www.linkedin.com/company/best-credit-analysis-llc</a> |
-| <a href="tel:617-429-2601"><img src="images/icons/phone.png" width="50px"></img>617-429-2601</a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a> |
-| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a> |
+| <a href="mailto:jimmy@bestcreditanalysis.com"><img src="images/icons/email.png" width="50px"></img></a> | <a href="https://www.linkedin.com/company/best-credit-analysis-llc"><img src="images/icons/linkedin.png" width="50px"></img></a> |
+| <a href="tel:617-429-2601"><img src="images/icons/phone.png" width="50px"></img>617-429-2601</a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img></a> |
+| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img></a> |
 
 | Social Media |
 | --- |
