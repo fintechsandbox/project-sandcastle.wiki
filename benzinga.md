@@ -20,7 +20,7 @@ Benzinga Cloud is a suite of financial and corporate data services provided by t
 | Contact | Details |
 | :-- | :-- |
 | <a href="mailto:licensing@benzinga.com"><img src="images/icons/email.png" width="50px"></img></a> | <a href="https://www.linkedin.com/company/benzinga"><img src="images/icons/linkedin.png" width="50px"></img></a> |
-| <a href="tel:+1-248-636-1322"><img src="images/icons/phone.png" width="50px"></img>+1-248-636-1322</a>    | <a href="https://www.crunchbase.com/organization/benzinga#/entity"><img src="images/icons/crunchbase.jpg" width="50px"></img></a> |
+| <a href="tel:+1-248-636-1322"><img src="images/icons/phone.png" width="50px"></img></a>    | <a href="https://www.crunchbase.com/organization/benzinga#/entity"><img src="images/icons/crunchbase.jpg" width="50px"></img></a> |
 | | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img></a> |
 
 | Social Media |
