@@ -13,9 +13,9 @@ Thomson Reuters understands your need to get the content, data, and access to in
 
 | Contact | Details |
 | :-- | :-- |
-| <a href="mailto:FinTech.Sandbox@thomsonreuters.com"><img src="images/icons/email.png" width="50px"></img>FinTech.Sandbox@thomsonreuters.com</a> | <a href="{ linkedin }"><img src="images/icons/linkedin.png" width="50px"></img>{ linkedin }</a> |
-| <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a> |
-| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a> |
+| <a href="mailto:FinTech.Sandbox@thomsonreuters.com"><img src="images/icons/email.png" width="50px"></img></a> | <a href="https://www.linkedin.com/company-beta/1400/"><img src="images/icons/linkedin.png" width="50px"></img></a> |
+| <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img></a>    | <a href="https://www.crunchbase.com/organization/thomson-reuters"><img src="images/icons/crunchbase.jpg" width="50px"></img></a> |
+| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img></a> |
 
 | Social Media |
 | --- |
@@ -82,9 +82,6 @@ Data management for improved risk data aggregation and reporting.
 
 Thomson Reuters Permanent Identifier (PermID) is a machine-readable identifier developed to create a unique reference for any data item. While most identifier schemas span subsets of entity types or categories, PermID provides comprehensive identification across a wide variety of entity types including organizations, instruments, funds, issuers and people. Unlike stock tickers and other such symbols, PermID never changes, helping you handle today’s complex data management challenges, eliminate mapping inconsistencies, reduce operational risk, and streamline end-to-end workflow processes across various platforms.
 
-### Sample Product ###
-{ product1_description }
-
 **Business Model Specs:**
 * Cost or Licensing Structures: { product1_costs }
 
@@ -107,7 +104,7 @@ Thompson Reuters provides access to thousands of fundamental data points from th
 
 [Hopefully] helpful files:
 
-1. #####[TR Quant Data sources - TRQA_DataSources042014.pdf](https://github.com/fintechsandbox/project-sandcastle/blob/master/data_providers/thomson_reuters/thomson_reuters/TRQA_DataSources042014.pdf)  
+1. ##### [TR Quant Data sources - TRQA_DataSources042014.pdf](https://github.com/fintechsandbox/project-sandcastle/blob/master/data_providers/thomson_reuters/thomson_reuters/TRQA_DataSources042014.pdf)  
 High level document of QA sources and corresponding licenses. Super helpful for quick checks into TR holdings. Note this is only for the QA product line. The six data sets listed below should help point you in the right direction of what you need and then the pdf mentioned will give you the exact detail of sources:
   - Datastream (pricing data)
   - Starmine (factor modeling data)
