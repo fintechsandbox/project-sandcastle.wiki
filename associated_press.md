@@ -13,15 +13,15 @@ The Associated Press is the world’s largest news company with over 2000 report
 
 | Contact | Details |
 | :-- | :-- |
-| <a href="mailto:ddesaulniers@ap.org"><img src="images/icons/email.png" width="50px"></img>ddesaulniers@ap.org</a> | <a href="https://www.linkedin.com/company/associated-press?trk=company_logo"><img src="images/icons/linkedin.png" width="50px"></img>https://www.linkedin.com/company/associated-press?trk=company_logo</a> |
-| <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a> |
-| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a> |
+| <a href="mailto:ddesaulniers@ap.org"><img src="images/icons/email.png" width="50px"></img></a> | <a href="https://www.linkedin.com/company/associated-press?trk=company_logo"><img src="images/icons/linkedin.png" width="50px"></img></a> |
+| <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img></a>    | <a href="https://www.crunchbase.com/organization/associated-press"><img src="images/icons/crunchbase.jpg" width="50px"></img></a> |
+| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img></a> |
 
 | Social Media |
 | --- |
-| <a href="https://twitter.com/AP"><img src="images/icons/twitter.png" width="50px"></img>https://twitter.com/AP</a> |
-| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
-| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
+| <a href="https://twitter.com/AP"><img src="images/icons/twitter.png" width="50px"></img></a> |
+| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img></a> |
+| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img></a> |
 
 
 ##Sandbox Member:
