@@ -15,15 +15,15 @@ Tradier is dedicated to helping its partners succeed. All of our APIs and data a
 
 | Contact | Details |
 | :-- | :-- |
-| <a href="mailto:FinTechSandbox@tradier.com"><img src="images/icons/email.png" width="50px"></img>FinTechSandbox@tradier.com</a> | <a href="https://www.linkedin.com/company/tradier"><img src="images/icons/linkedin.png" width="50px"></img>https://www.linkedin.com/company/tradier</a> |
-| <a href="tel:1.980.272.3670"><img src="images/icons/phone.png" width="50px"></img>1.980.272.3670</a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a> |
-| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a> |
+| <a href="mailto:FinTechSandbox@tradier.com"><img src="images/icons/email.png" width="50px"></img></a> | <a href="https://www.linkedin.com/company/tradier"><img src="images/icons/linkedin.png" width="50px"></img></a> |
+| <a href="tel:1.980.272.3670"><img src="images/icons/phone.png" width="50px"></img></a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img></a> |
+| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img></a> |
 
 | Social Media |
 | --- |
-| <a href="https://twitter.com/tradier"><img src="images/icons/twitter.png" width="50px"></img>https://twitter.com/tradier</a> |
-| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
-| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
+| <a href="https://twitter.com/tradier"><img src="images/icons/twitter.png" width="50px"></img></a> |
+| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img></a> |
+| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img></a> |
 
 
 ## Sandbox Member:
