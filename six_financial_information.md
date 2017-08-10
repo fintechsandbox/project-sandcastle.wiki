@@ -20,15 +20,15 @@ SIX Financial Information maintains offices in 23 countries, combining the advan
 
 | Contact | Details |
 | :-- | :-- |
-| <a href="mailto:FinTechSandbox.US@six-group.com"><img src="images/icons/email.png" width="50px"></img>FinTechSandbox.US@six-group.com</a> | <a href="https://www.linkedin.com/company/six-financial-information"><img src="images/icons/linkedin.png" width="50px"></img>https://www.linkedin.com/company/six-financial-information</a> |
-| <a href="tel:1.888.Telekurs (888.835.3587)"><img src="images/icons/phone.png" width="50px"></img>1.888.Telekurs (888.835.3587)</a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a> |
-| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a> |
+| <a href="mailto:FinTechSandbox.US@six-group.com"><img src="images/icons/email.png" width="50px"></img></a> | <a href="https://www.linkedin.com/company/six-financial-information"><img src="images/icons/linkedin.png" width="50px"></img></a> |
+| <a href="tel:1.888.Telekurs (888.835.3587)"><img src="images/icons/phone.png" width="50px"></img></a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img></a> |
+| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img></a> |
 
 | Social Media |
 | --- |
-| <a href="http://twitter.com/SIX_FI"><img src="images/icons/twitter.png" width="50px"></img>http://twitter.com/SIX_FI</a> |
-| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
-| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
+| <a href="http://twitter.com/SIX_FI"><img src="images/icons/twitter.png" width="50px"></img></a> |
+| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img></a> |
+| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img></a> |
 
 
 ## Sandbox Member:
