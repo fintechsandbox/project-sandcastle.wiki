@@ -20,15 +20,15 @@ For each category, TradeBlock offers live and historical raw data, as well as pr
 
 | Contact | Details |
 | :-- | :-- |
-| <a href="mailto:sandbox@tradeblock.com"><img src="images/icons/email.png" width="50px"></img>sandbox@tradeblock.com</a> | <a href="https://www.linkedin.com/company/tradeblock"><img src="images/icons/linkedin.png" width="50px"></img>https://www.linkedin.com/company/tradeblock</a> |
-| <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a> |
-| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a> |
+| <a href="mailto:sandbox@tradeblock.com"><img src="images/icons/email.png" width="50px"></img></a> | <a href="https://www.linkedin.com/company/tradeblock"><img src="images/icons/linkedin.png" width="50px"></img></a> |
+| <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img></a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img></a> |
+| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img></a> |
 
 | Social Media |
 | --- |
-| <a href="https://twitter.com/tradeblock"><img src="images/icons/twitter.png" width="50px"></img>https://twitter.com/tradeblock</a> |
-| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
-| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
+| <a href="https://twitter.com/tradeblock"><img src="images/icons/twitter.png" width="50px"></img></a> |
+| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img></a> |
+| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img></a> |
 
 
 ## Sandbox Member:
