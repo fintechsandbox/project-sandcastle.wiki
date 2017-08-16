@@ -1,5 +1,5 @@
 
-[[images/{ logo }]]
+[[images/etflogic.jpg]]
 ETFLogic
 ========
 <a href="www.etflogic.io">www.etflogic.io</a>
