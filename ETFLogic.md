@@ -10,9 +10,11 @@ ETFLogic is a FinTech platform that delivers data analytics, signals and insight
 
 | Contact | Details |
 | :-- | :-- |
-| <a href="mailto:info@etflogic.io"><img src="images/icons/email.png" width="50px"></img></a> | | <a href=""><img src="images/icons/linkedin.png" width="50px"></img></a> |"><img src="images/icons/linkedin.png" width="50px"></img></a> |
-| <a href="tel:4126082580"><img src="images/icons/phone.png" width="50px"></img></a>    | <a href="https://www.crunchbase.com/organization/etf-logic"><img src="images/icons/crunchbase.jpg" width="50px"></img></a> |
-| |  |
+| <a href="mailto:info@etflogic.io"><img src="images/icons/email.png" width="50px"></img></a> | |
+| <a href="https://www.linkedin.com/company-beta/11171504/"><img src="images/icons/linkedin.png" width="50px"></img></a> | |
+| <a href="tel:4126082580"><img src="images/icons/phone.png" width="50px"></img></a> | |
+| <a href="https://www.crunchbase.com/organization/etf-logic"><img src="images/icons/crunchbase.jpg" width="50px"></img></a> | |
+| | |
 
 | Social Media |
 | --- |
