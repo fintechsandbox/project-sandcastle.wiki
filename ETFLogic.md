@@ -29,7 +29,7 @@ ETFLogic is a FinTech platform that delivers data analytics, signals and insight
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
-| <img src=" " width="50px"> | Chaith Kondagunta | Founder, CEO| chaith at etflogic.io | |  |  |  |
+| <img src=" " width="50px"> | Chaith Kondagunta | Founder, CEO| chaith at etflogic.io | https://www.linkedin.com/in/chaith-kondragunta-b240522/ |  |  |  |
 | <img src=" " width="50px"> | Emil G Tarazi | Founder, Quantitative Analyst, ETF Trader| emil at etflogic.io | https://www.linkedin.com/in/tarazi/ |  |  | KDB, C++, Python, Quant Analysis, Portfolio Optimization, High Frequency Trading, ETFs |
 
 
