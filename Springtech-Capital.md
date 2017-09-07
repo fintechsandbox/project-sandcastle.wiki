@@ -20,6 +20,9 @@ Springtech is a quantitative investment management firm that helps investors gro
 | Name | Role | Email |  
 |------|------|-------|
 | Katie Leininger | Co-founder and Partner | katie@springtechcapital.com |
+| Dave Leininger | Co-founder and Partner | dave@springtechcapital.com |
+| Hunter Fries | Software Engineer | hunter@springtechcapital.com |
+| Erik Hawkins| Data Scientist | erik@springtechcapital.com |
 
 ### Contributed To ###
 Links to repos and wiki articles with details to record their **Give Backs**
