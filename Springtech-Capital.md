@@ -10,8 +10,6 @@ Springtech is a quantitative investment management firm that helps investors gro
 | Contact | Details |
 | :-- | :-- |
 | <a href="mailto:katie@springtechcapital.com"><img src="images/icons/email.png" width="50px"></img></a> | <a href="https://www.linkedin.com/company-beta/16174746/"><img src="images/icons/linkedin.png" width="50px"></img></a> |
-| <a href="tel:904-994-9744"><img src="images/icons/phone.png" width="50px"></img></a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img></a> |
-| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img></a> |
 
 | Social Media |
 | --- |
