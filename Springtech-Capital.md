@@ -1,6 +1,7 @@
 <img height=50% width=50% src='https://static1.squarespace.com/static/57579ba6a3360cc13059e263/t/59724c3be4fcb55d92154b27/1500663620937/?format=1500w'>
 
 ========
+
 <a href="{Springtech Capital}">http://www.springtechcapital.com</a>
 
 Springtech is a quantitative investment management firm that helps investors grow their wealth and their impact. Our mission is to deliver superior risk-adjusted returns and downside protection to our investors. Springtech makes hedge fund investing transparent and flexible, and our team invests our money the same way we invest yours. We also invest 10% of our net profits in organizations that are changing the world. So as we grow, so does our impact.
@@ -10,12 +11,6 @@ Springtech is a quantitative investment management firm that helps investors gro
 | Contact | Details |
 | :-- | :-- |
 | <a href="mailto:katie@springtechcapital.com"><img src="images/icons/email.png" width="50px"></img></a> | <a href="https://www.linkedin.com/company-beta/16174746/"><img src="images/icons/linkedin.png" width="50px"></img></a> |
-
-| Social Media |
-| --- |
-| <a href="{ twitter }"><img src="images/icons/twitter.png" width="50px"></img></a> |
-| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img></a> |
-| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img></a> |
 
 ### Sandbox Member: ###
 * Member Since: September 6, 2017
