@@ -20,7 +20,6 @@ Springtech is a quantitative investment management firm that helps investors gro
 | Name | Role | Email |  
 |------|------|-------|
 | Katie Leininger | Co-founder and Partner | katie@springtechcapital.com |
-https://www.linkedin.com/in/kathrynleininger/
 
 ### Contributed To ###
 Links to repos and wiki articles with details to record their **Give Backs**
