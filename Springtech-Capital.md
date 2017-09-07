@@ -1,6 +1,5 @@
 <img height=50% width=50% src='https://static1.squarespace.com/static/57579ba6a3360cc13059e263/t/59724c3be4fcb55d92154b27/1500663620937/?format=1500w'>
 
-========
 
 <a href="{Springtech Capital}">http://www.springtechcapital.com</a>
 
