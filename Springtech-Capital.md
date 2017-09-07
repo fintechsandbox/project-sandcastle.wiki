@@ -1,4 +1,4 @@
-[[images/{https://www.dropbox.com/s/v84nf0awkmzw5aq/Springtech_Logo_color.png?dl=0}]]
+[[images/{![](https://www.dropbox.com/s/v84nf0awkmzw5aq/Springtech_Logo_color.png?dl=0)}]]
 { Springtech Capital }
 ========
 <a href="{ Springtech Capital }">{ http://www.springtechcapital.com }</a>
