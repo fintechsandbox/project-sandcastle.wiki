@@ -1,15 +1,16 @@
-![](https://www.dropbox.com/s/v84nf0awkmzw5aq/Springtech_Logo_color.png?dl=0)
-{ Springtech Capital }
-========
-<a href="{ Springtech Capital }">{ http://www.springtechcapital.com }</a>
+<img height=50% width=50% src='https://static1.squarespace.com/static/57579ba6a3360cc13059e263/t/59724c3be4fcb55d92154b27/1500663620937/?format=1500w'>
 
-{ Springtech is a quantitative investment management firm that helps investors grow their wealth and their impact. Our mission is to deliver superior risk-adjusted returns and downside protection to our investors. Springtech makes hedge fund investing transparent and flexible, and our team invests our money the same way we invest yours. We also invest 10% of our net profits in organizations that are changing the world. So as we grow, so does our impact.  }
+Springtech Capital
+========
+<a href="{Springtech Capital}">http://www.springtechcapital.com</a>
+
+Springtech is a quantitative investment management firm that helps investors grow their wealth and their impact. Our mission is to deliver superior risk-adjusted returns and downside protection to our investors. Springtech makes hedge fund investing transparent and flexible, and our team invests our money the same way we invest yours. We also invest 10% of our net profits in organizations that are changing the world. So as we grow, so does our impact.
 
 ### Company Information ###
 
 | Contact | Details |
 | :-- | :-- |
-| <a href="mailto:{ email }"><img src="images/icons/email.png" width="50px"></img></a> | <a href="{ linkedin }"><img src="images/icons/linkedin.png" width="50px"></img></a> |
+| <a href="{mailto:katie@springtechcapital.com} "><img src="images/icons/email.png" width="50px"></img></a> | <a href="{ linkedin }"><img src="images/icons/linkedin.png" width="50px"></img></a> |
 | <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img></a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img></a> |
 | | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img></a> |
 
@@ -20,8 +21,8 @@
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img></a> |
 
 ### Sandbox Member: ###
-* Member Since: { sandbox_start_date }
-* Alumni Since: { sandbox_alumni_start_date }
+* Member Since: September 6, 2017
+* Alumni Since: NA
 
 ### Team Information ###
 
@@ -33,4 +34,10 @@
 Links to repos and wiki articles with details to record their **Give Backs**
 
 ### Product Description ###
-A description of the product being offered (very similar format to Data-Provider)
+Investment management services, starting with 2 hedge funds open to accredited investors:
+
+* Fund I (2018): A largely systematic and technical quant fund, trading highly liquid securities (primarily futures) both long and short. 
+* Fund II (2019): An impact fund, investing in publicly-traded securities that meet our fundamental, ESG (Environmental, Social and Governance) and social impact criteria. 
+
+All Springtech research and trading is conducted using our in-house algorithmic trading platform called StockTrack. StockTrack includes a strategy development sandbox, backtesting, automated live trading, and portfolio analytics. Our trading algorithms rely on external data and internal proprietary indicators that have been developed by our team over the last 3 years. 
+
