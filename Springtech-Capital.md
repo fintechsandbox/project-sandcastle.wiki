@@ -1,6 +1,5 @@
 <img height=50% width=50% src='https://static1.squarespace.com/static/57579ba6a3360cc13059e263/t/59724c3be4fcb55d92154b27/1500663620937/?format=1500w'>
 
-Springtech Capital
 ========
 <a href="{Springtech Capital}">http://www.springtechcapital.com</a>
 
@@ -11,7 +10,7 @@ Springtech is a quantitative investment management firm that helps investors gro
 | Contact | Details |
 | :-- | :-- |
 | <a href="mailto:katie@springtechcapital.com"><img src="images/icons/email.png" width="50px"></img></a> | <a href="https://www.linkedin.com/company-beta/16174746/"><img src="images/icons/linkedin.png" width="50px"></img></a> |
-| <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img></a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img></a> |
+| <a href="tel:904-994-9744"><img src="images/icons/phone.png" width="50px"></img></a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img></a> |
 | | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img></a> |
 
 | Social Media |
