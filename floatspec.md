@@ -2,7 +2,7 @@
 ========
 <a href="floatspec.com">Floatspec</a>
 
-{ Company description }
+Floatspec is changing the way companies and their shareholders interact. Our cloud-based SaaS platform gives corporations scalable, data-backed insights to facilitate investor dialogue and enable critical business decision making. Our flexible platform informs day-to-day actions of corporate investor relations and management teams, increasing efficiency for their most important responsibilities. 
 
 ### Company Information ###
 
