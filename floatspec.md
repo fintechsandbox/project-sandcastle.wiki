@@ -22,7 +22,7 @@
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
 | <a href="https://www.floatspec.com/team/">Team | Chris Friend | CTO | chris.friend@floatspec.com | <a href="https://www.linkedin.com/in/christopherlfriend/">LinkedIn | <a href="https://twitter.com/friendchristoph">Twitter | <a href="https://fintechsandbox.slack.com/messages/@U7SUL6UQN">Slack | tbd |
-| href="https://www.floatspec.com/team/">Team | Peter Heye | CEO | peter.heye@floatspec.com | <a href="https://www.linkedin.com/in/peter-heye/">LinkedIn | | | tbd |
+| <a href="https://www.floatspec.com/team/">Team | Peter Heye | CEO | peter.heye@floatspec.com | <a href="https://www.linkedin.com/in/peter-heye/">LinkedIn | | | tbd |
 
 ### Contributed To ###
 Links to repos and wiki articles with details to record their **Give Backs**
