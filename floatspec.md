@@ -1,6 +1,6 @@
 ![](https://static1.squarespace.com/static/59b94742f9a61ebc232cc3e0/t/59e4e9bff9a61e7e0818000b/1508287123809/?format=500w)
 ========
-<a href="floatspec.com">Floatspec</a> is changing the way companies and their shareholders interact. Our cloud-based SaaS platform gives corporations scalable, data-backed insights to facilitate investor dialogue and enable critical business decision making. Our flexible platform informs day-to-day actions of corporate investor relations and management teams, increasing efficiency for their most important responsibilities. 
+<a href="floatspec.com">Floatspec</a> is changing the way companies and their shareholders interact. Our cloud-based SaaS platform gives corporations scalable, data-backed insights to facilitate investor dialogue and enable critical business decision making. Our flexible web application informs day-to-day actions of corporate investor relations and management teams, increasing efficiency for their most important responsibilities. 
 
 ### Company Information ###
 
