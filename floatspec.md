@@ -6,9 +6,8 @@
 
 | Contact | Details |
 | :-- | :-- |
-| <a href="mailto:info@floatspec.com"><img src="images/icons/email.png" width="50px"></img></a> | <a href="{ linkedin }"><img src="images/icons/linkedin.png" width="50px"></img></a> |
-| <a href="tel:2035643174"><img src="images/icons/phone.png" width="50px"></img></a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img></a> |
-| 
+| <a href="mailto:info@floatspec.com"><img src="images/icons/email.png" width="50px"></img></a> | <a href="https://www.linkedin.com/company/floatspec/"><img src="images/icons/linkedin.png" width="50px"></img></a> |
+| <a href="tel:2035643174"><img src="images/icons/phone.png" width="50px"></img></a>    | <a href="https://crunchbase.com/organization/floatspec"><img src="images/icons/crunchbase.jpg" width="50px"></img></a> |
 
 | Social Media |
 | --- |
@@ -21,8 +20,8 @@
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
-| <a href="https://www.floatspec.com/team/">Chris | Chris Friend | CTO | chris.friend@floatspec.com | <a href="https://www.linkedin.com/in/christopherlfriend/">LinkedIn | <a href="https://twitter.com/friendchristoph">Twitter | <a href="https://fintechsandbox.slack.com/messages/@U7SUL6UQN">Slack | tbd |
-| <a href="https://www.floatspec.com/team/">Peter | Peter Heye | CEO | peter.heye@floatspec.com | <a href="https://www.linkedin.com/in/peter-heye/">LinkedIn | | | tbd |
+| <a href="https://www.floatspec.com/team/">Chris | Chris Friend | CTO | <a href="mailto:chris.friend@floatspec.com">Chris | <a href="https://www.linkedin.com/in/christopherlfriend/">LinkedIn | <a href="https://twitter.com/friendchristoph">Twitter | <a href="https://fintechsandbox.slack.com/messages/@U7SUL6UQN">Slack | tbd |
+| <a href="https://www.floatspec.com/team/">Peter | Peter Heye | CEO | <a href="mailto:peter.heye@floatspec.com">Peter | <a href="https://www.linkedin.com/in/peter-heye/">LinkedIn | | | tbd |
 
 ### Contributed To ###
 Links to repos and wiki articles with details to record their **Give Backs**
