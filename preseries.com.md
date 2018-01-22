@@ -1,4 +1,4 @@
-[[images/{ logo }]]
+[[https://media.licdn.com/mpr/mpr/shrink_200_200/AAEAAQAAAAAAAAjWAAAAJGVmNmM2ZDA5LWMwZmEtNDQwMi04MDQzLWNhZWZjMDVhNTFiMA.png]]
 PreSeries.com
 ========
 <a href="https://preseries.com">PreSeries.com</a>
