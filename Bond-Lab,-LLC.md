@@ -1,4 +1,3 @@
-[[images/{name}]]
 Bond Lab, LLC
 ========
 <a href="{ website}"> www.bondlab.io </a>
