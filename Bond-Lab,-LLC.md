@@ -23,11 +23,11 @@ Bond Lab, LLC
 
 ### Team Information ###
 
-| Profile | Name               | Role    | Email Address    | LinkedIn | Slack | Skills          |                  
-|---------|--------------------|---------|------------------|----------|-------|-----------------|
-|         | Glenn Schultz, CFA | Founder | glenn@bondlab.io |          |       | MBS trading valuation |
-|         | Dylan Hall         | CTO     | dylan@bondlab.io |          |       |                 |
-|         | Shima Rayej        | CPO     | shima@bondlab.io |          |       |                 | 
+| Profile | Name               | Role    | Email Address    | LinkedIn | Slack | Skills                          |                  
+|---------|--------------------|---------|------------------|----------|-------|---------------------------------|
+|         | Glenn Schultz, CFA | Founder | glenn@bondlab.io |          |       | Fixed Income trading & valuation|
+|         | Dylan Hall         | CTO     | dylan@bondlab.io |          |       | Data Science / Machine Learning |
+|         | Shima Rayej        | CPO     | shima@bondlab.io |          |       | Autonomous Vechicles/ ML        | 
 
 
 ### Contributed To ###
