@@ -3,13 +3,13 @@ Bravos.co
 ========
 <a href="https://bravos.co">Bravos.co</a>
 
-{ Company description }
+Bravos.co is a replacement for the (now shut down) Google Finance. It features a clean interface for tracking public companies, cryptocurrencies, and even private companies. The platform pulls in news, social conversations, and key financial data, and has modern features like a "Dark Mode" and mobile site.
 
 ### Company Information ###
 
 | Contact | Details |
 | :-- | :-- |
-| <a href="mailto:dan@bravosfinance.com"><img src="images/icons/email.png" width="50px"></img></a> | |
+| <a href="mailto:dan@bravosfinance.com"><img src="images/icons/email.png" width="50px"></img></a> | Email Dan Axelsen |
 
 | Social Media |
 | --- |
