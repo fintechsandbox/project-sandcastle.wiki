@@ -4,7 +4,7 @@
 [[images/{ logo }]]
 { name }
 ========
-<a href="{ website }">{ website }</a>
+<a href="{ https://bravos.co }">{ Bravos.co }</a>
 
 { Company description }
 
