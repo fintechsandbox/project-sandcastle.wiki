@@ -9,15 +9,11 @@ Bravos.co
 
 | Contact | Details |
 | :-- | :-- |
-| <a href="mailto:{ dan@bravosfinance.com }"><img src="images/icons/email.png" width="50px"></img></a> | |
-| | |
-| | |
+| <a href="mailto:dan@bravosfinance.com"><img src="images/icons/email.png" width="50px"></img></a> | |
 
 | Social Media |
 | --- |
-|  |
-|  |
-|  |
+| TBD |
 
 ### Sandbox Member: ###
 * Member Since: September 18, 2018
