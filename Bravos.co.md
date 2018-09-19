@@ -1,7 +1,6 @@
 ![Image](https://s3.amazonaws.com/bravos.co/Bravos.png)
 
-========
-<a href="https://bravos.co">Bravos.co</a>
+Site: <a href="https://bravos.co">Bravos.co</a>
 
 Bravos.co is a replacement for the (now shut down) Google Finance. It features a clean interface for tracking public companies, cryptocurrencies, and even private companies. The platform pulls in news, social conversations, and key financial data, and has modern features like a "Dark Mode" and mobile site.
 
