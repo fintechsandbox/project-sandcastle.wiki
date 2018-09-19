@@ -26,10 +26,10 @@ Bravos.co
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
-| <img src="{ person1_image }" width="50px"> | { person1_name } | { person1_role } | { person1_email } | { person1_linkedin } | { person1_twitter } | { person1_slack } | { person1_skills } |
+| <img src="https://media.licdn.com/dms/image/C4D03AQGIbZD4cPRtAg/profile-displayphoto-shrink_200_200/0?e=1542844800&v=beta&t=XKsR45UufG0BJMZUIRzXoX3jQBkpkuhU6LeS1lj-nMc" width="50px"> | Daniel Axelsen | Founder | dan@bravosfinance.com | https://www.linkedin.com/in/danielaxelsen/ | TBD | TBD | TBD |
 
 ### Contributed To ###
-Links to repos and wiki articles with details to record their **Give Backs**
+(Coming soon)
 
 ### Product Description ###
-A description of the product being offered (very similar format to Data-Provider)
+Bravos.co is a replacement for the (now shut down) Google Finance. It features a clean interface for tracking public companies, cryptocurrencies, and even private companies. The platform pulls in news, social conversations, and key financial data, and has modern features like a "Dark Mode" and mobile site.
