@@ -20,8 +20,7 @@ Bravos.co
 |  |
 
 ### Sandbox Member: ###
-* Member Since: { September 18, 2018 }
-* Alumni Since: { sandbox_alumni_start_date }
+* Member Since: September 18, 2018
 
 ### Team Information ###
 
