@@ -1,4 +1,4 @@
-[[images/![Bravos Logo](https://s3.amazonaws.com/bravos.co/Bravos.png)]]
+(https://s3.amazonaws.com/bravos.co/Bravos.png)
 ========
 <a href="https://bravos.co">Bravos.co</a>
 
