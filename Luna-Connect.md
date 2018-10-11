@@ -13,9 +13,7 @@ Luna Connect replaces expensive, manual, underwriting processes with automated d
 
 | Social Media |
 | --- |
-| <a href="{ twitter }"><img src="images/icons/twitter.png" width="50px"></img></a> |
-| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img></a> |
-| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img></a> |
+| <a href="https://twitter.com/lunaconnect"><img src="images/icons/twitter.png" width="50px"></img></a> |
 
 ### Sandbox Member: ###
 * Member Since: { sandbox_start_date }
