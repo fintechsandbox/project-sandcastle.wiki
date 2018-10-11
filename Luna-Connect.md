@@ -16,8 +16,7 @@ Luna Connect replaces expensive, manual, underwriting processes with automated d
 | <a href="https://twitter.com/lunaconnect"><img src="images/icons/twitter.png" width="50px"></img></a> |
 
 ### Sandbox Member: ###
-* Member Since: { sandbox_start_date }
-* Alumni Since: { sandbox_alumni_start_date }
+* Member Since: September 2018
 
 ### Team Information ###
 
