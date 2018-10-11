@@ -6,8 +6,8 @@ Luna Connect replaces expensive, manual, underwriting processes with automated d
 
 ### Company Information ###
 
-| Contact | Details |
-| :-- | :-- |
+| Contact |
+| :-- |
 | <a href="mailto:hello@lunaconnect.io"><img src="images/icons/email.png" width="50px"></a> 
 | <a href="https://www.linkedin.com/company/lunaconnect/"><img src="images/icons/linkedin.png" width="50px"></img></a> |
 
