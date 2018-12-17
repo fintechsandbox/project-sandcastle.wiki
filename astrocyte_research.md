@@ -2,7 +2,7 @@
 
 Astrocyte Research
 ========
-<a href="https://astrocyte.io">astrocyte.io</a>
+<a href="https://www.astrocyte.io/?utm_source=fintechsandbox&utm_medium=github-wiki&utm_campaign=sandbox-participants">astrocyte.io</a>
 
 Astrocyte Research® provides tools, technologies and proprietary strategies that outperform custom benchmarks at lower fees.
 
@@ -36,13 +36,13 @@ A description of the product being offered (very similar format to Data-Provider
 
 <img src="images/products/astrocyte_portformer.png" alt="Portformer by Astrocyte Research" width="300px">
 
-**Moneyball for mutual funds**
+<a href="https://use.portformer.com/?utm_source=fintechsandbox&utm_medium=github-wiki&utm_campaign=astrocyte_research">**Moneyball for mutual funds**</a>
 
 Portformer™ is an online financial research tool that helps RIAs save money for their clients by finding low-cost ETF alternatives to mutual fund investments
 
-<img src="images/people/astrocyte_breakpoint.png" alt="Breakpoint by Astrocyte Research"  width="300px">
+<img src="images/products/astrocyte_breakpoint.png" alt="Breakpoint by Astrocyte Research"  width="300px">
 
-**Does your portfolio adapt as fast as market conditions change?**
+**<a href="https://chartpack.breakpoint.report/?utm_source=fintechsandbox&utm_medium=github-wiki&utm_campaign=astrocyte_research">Does your portfolio adapt as fast as market conditions change?</a>**
 
 For professional investors who consider correlation and regime changes, Breakpoint™ provides global market alerts and forecasts that help them adjust their strategy through advanced machine learning.
 
