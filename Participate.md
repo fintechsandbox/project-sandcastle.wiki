@@ -1,4 +1,4 @@
-[[images/Algo Depth/algodepth.png]]
+[[images/algodepth.jpg]]
 Algo Depth
 ========
 <a href="https://www.algodepth.com/">https://www.algodepth.com/</a>
