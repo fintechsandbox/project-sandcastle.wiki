@@ -1,7 +1,4 @@
-###### Copy this code by clicking edit (Don't edit this template file!) 
-###### Then create a new page pasting this code as a basic layout
-###### Edit the curly braces with your company information, delete any unneeded text
-[[E:/Columbia Stat/Algo Depth/algodepth.png]]
+[[images/Algo Depth/algodepth.png]]
 Algo Depth
 ========
 <a href="https://www.algodepth.com/">https://www.algodepth.com/</a>
