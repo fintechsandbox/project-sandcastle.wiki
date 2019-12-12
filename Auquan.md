@@ -38,7 +38,7 @@ Auquan provides data science solutions to Investment Managers to add machine lea
 
 Auquan is the Investment Manager’s data science platform - we enable portfolio managers to reinforce their existing investment decisions with data-driven insights. We offer solutions across the entire investment workflow, from idea generation, investment research, factor modelling and portfolio construction. Depending on where they are in adopting data science, Auquan helps them in three stages:
 
-1. Getting you comfortable with using data - We will combine, gather and prepare data to give you access to newer datasets their are not even looking at right now
+1. Getting them comfortable with using data - We will combine, gather and prepare data to give you access to newer datasets they're are not even looking at right now
 2. Finding patterns and relationships in these datasets to draw insights that feed into the investment process
 3. Assisting them to make better decisions through forward-looking, predictive models
 
