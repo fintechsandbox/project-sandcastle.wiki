@@ -1,8 +1,9 @@
 
 <img src="https://auquan.com/wp-content/uploads/2018/09/cropped-Aquan_Logo.png">
-##Auquan##
-========
-<a href="clients.auquan.com">Client Website</a> || 
+###Auquan###
+
+
+<a href="clients.auquan.com">Client Website</a>     ||     
 <a href="quant-quest.auquan.com">Competition Platform</a>
 
 Auquan is a high growth data science company operating in the fintech space and based in London, UK. A graduate of Techstars 2018, Auquan closed its seed round in early 2019 with a plan to become the data science platform for the finance industry. Currently, they serve London’s institutional investors with data science and machine learning solutions to their investment problems. Auquan does this by turbocharging their in-house data science team with solutions from their global community of over 13,000 data scientists who come from a wide range of backgrounds, including both the professional world (e.g. google and uber) and academia (MIT and Oxford). Solutions are sourced via their competition platform and then combined and developed in-house into a deployable solution for the client. Clients have included: Optiver, & Global Asset Managers with $300bn & 500bn assets under management.
