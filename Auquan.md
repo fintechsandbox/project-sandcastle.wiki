@@ -26,11 +26,9 @@ Auquan is a high growth data science company operating in the fintech space and 
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
-| <img src="https://media.licdn.com/dms/image/C4D03AQH7ZEqEwJxrww/profile-displayphoto-shrink_200_200/0?e=1581552000&v=beta&t=kVyyUrm4aNLAH__vJvFWsSBxoHtI5vBFq1FOyZ_5Q0U" width="50px"> | Chandini Jain | Founder/CEO | chandini@auquan.com | https://www.linkedin.com/in/chandinijain/ | Slack to be added | Quantitative Finance, Data Science, Statistics |
-
-| <img src="https://media.licdn.com/dms/image/C4D03AQFZR7mL2-zjPg/profile-displayphoto-shrink_200_200/0?e=1581552000&v=beta&t=Ivg1DRuQQMX_-1Z_e130r10YDWKsdGZdbPw-7wVOewE" width="50px"> | Shub Jain | Founder/CTO | shub@auquan.com | https://www.linkedin.com/in/shubj/ | Slack to be added | Dancing |
-
-| <img src="https://media.licdn.com/dms/image/C5603AQH1uGcaPyGD5g/profile-displayphoto-shrink_200_200/0?e=1581552000&v=beta&t=r49QaVJeFI60mfirbwH_GlOoCIl3AgbIH8mgP4nZXQM" width="50px"> | David Ardagh | Marketing & Community | david@auquan.com | https://www.linkedin.com/in/davidardagh/ | Slack to be added | Community building, Marketing|
+| <img src="https://media.licdn.com/dms/image/C4D03AQH7ZEqEwJxrww/profile-displayphoto-shrink_200_200/0?e=1581552000&v=beta&t=kVyyUrm4aNLAH__vJvFWsSBxoHtI5vBFq1FOyZ_5Q0U" width="50px"> | Chandini Jain | Founder/CEO | chandini@auquan.com | https://www.linkedin.com/in/chandinijain/ || Slack to be added | Quantitative Finance, Data Science, Statistics |
+| <img src="https://media.licdn.com/dms/image/C4D03AQFZR7mL2-zjPg/profile-displayphoto-shrink_200_200/0?e=1581552000&v=beta&t=Ivg1DRuQQMX_-1Z_e130r10YDWKsdGZdbPw-7wVOewE" width="50px"> | Shub Jain | Founder/CTO | shub@auquan.com | https://www.linkedin.com/in/shubj/ || Slack to be added | Dancing |
+| <img src="https://media.licdn.com/dms/image/C5603AQH1uGcaPyGD5g/profile-displayphoto-shrink_200_200/0?e=1581552000&v=beta&t=r49QaVJeFI60mfirbwH_GlOoCIl3AgbIH8mgP4nZXQM" width="50px"> | David Ardagh | Marketing & Community | david@auquan.com | https://www.linkedin.com/in/davidardagh/ || Slack to be added | Community building, Marketing|
 
 ### Contributed To ###
 Links to repos and wiki articles with details to record their **Give Backs**
