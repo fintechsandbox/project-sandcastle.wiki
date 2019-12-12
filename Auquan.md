@@ -1,7 +1,5 @@
 
 <img src="https://auquan.com/wp-content/uploads/2018/09/cropped-Aquan_Logo.png">
-###Auquan###
-
 
 <a href="clients.auquan.com">Client Website</a>     ||     
 <a href="quant-quest.auquan.com">Competition Platform</a>
@@ -37,4 +35,12 @@ Links to repos and wiki articles with details to record their **Give Backs**
 ### Product Description ###
 
 Auquan provides data science solutions to Investment Managers to add machine learning to their investment decisions, without requiring any internal data science capabilities. Auquan takes clients investment problems and returns investment solutions - in the language of finance. In between, Auquan will frame their question into a data science problem, prepare their data, remove financial domain knowledge, anonymise the data,  run a competition for our 13000 data scientists to get community-generated answers, test, verify and ensemble the solutions and prepare a single implementable solution that matches the client's needs. Solutions are accompanied by detailed model explanations, results analysis and implementation support, all for a fraction of the price of an in-house team.
+
+Auquan is the Investment Manager’s data science platform - we enable portfolio managers to reinforce their existing investment decisions with data-driven insights. We offer solutions across the entire investment workflow, from idea generation, investment research, factor modelling and portfolio construction. Depending on where you are in adopting data science, Auquan can help you in three stages:
+
+1. Getting you comfortable with using data - We will combine, gather and prepare data to give you access to newer datasets you are not even looking at right now
+2. Finding patterns and relationships in these datasets to draw insights that feed into the investment process
+3. Assisting you to make better decisions through forward-looking, predictive models
+
+And this sets this apart - Besides our internal team of data scientists, every solution offered by Auquan harnesses the intelligence of a global community of machine learning engineers and specialized experts with backgrounds in diverse skills like language processing, computer vision and deep learning. Quite similar to an expert network, we regularly tap into the knowledge of our community to constantly enhance and update our solutions. This means our solutions are never static, they always incorporate the newest, latest, best in class techniques.
 
