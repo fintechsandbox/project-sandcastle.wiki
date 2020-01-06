@@ -19,7 +19,7 @@ Auquan is a high growth data science company operating in the fintech space and 
 | <a href="https://www.facebook.com/tradewithauquan/"><img src="images/icons/facebook.png" width="50px"></img></a> |
 
 ### Sandbox Member: ###
-* Member Since: 14/12/19
+* Member Since: 01/01/20
 
 ### Team Information ###
 
