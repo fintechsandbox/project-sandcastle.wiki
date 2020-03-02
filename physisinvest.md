@@ -13,7 +13,7 @@ physisinvest
 
 | Contact | Details |
 | :-- | :-- |
-| <a href="mailto:{ email }"><img src="images/icons/email.png" width="50px"></img></a> | <a href="{ linkedin }"><img src="images/icons/linkedin.png" width="50px"></img></a> |
+| <a href="mailto:info@physisinvest.com"><img src="images/icons/email.png" width="50px"></img></a> | <a href="{ linkedin }"><img src="images/icons/linkedin.png" width="50px"></img></a> |
 | <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img></a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img></a> |
 | | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img></a> |
 
