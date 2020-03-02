@@ -3,7 +3,7 @@
 ###### Edit the curly braces with your company information, delete any unneeded text
 ![](https://physisinvest.com/assets/images/colour.webp)
 
-physisinvest
+Physis Investment
 ========
 <a href=" https://physisinvest.com/ "> https://physisinvest.com/</a>
 
