@@ -13,15 +13,15 @@ Physis Investment empowers investors to build customized investment and track en
 
 | Contact | Details |
 | :-- | :-- |
-| <a href="mailto:info@physisinvest.com"><img src="images/icons/email.png" width="50px"></img></a> | <a href="{ linkedin }"><img src="images/icons/linkedin.png" width="50px"></img></a> |
-| <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img></a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img></a> |
-| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img></a> |
+| <a href="mailto:info@physisinvest.com"><img src="images/icons/email.png" width="50px"></img></a> | <a href="https://www.linkedin.com/company/physisinvest"><img src="images/icons/linkedin.png" width="50px"></img></a> |
+| <a href="tel:+16178529852"><img src="images/icons/phone.png" width="50px"></img></a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img></a> |
+| 
 
 | Social Media |
 | --- |
-| <a href="{ twitter }"><img src="images/icons/twitter.png" width="50px"></img></a> |
-| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img></a> |
-| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img></a> |
+| <a href="https://twitter.com/physisinvest"><img src="images/icons/twitter.png" width="50px"></img></a> |
+| <a href="https://www.instagram.com/physisinvest"><img src="images/icons/instagram.png" width="50px"></img></a> |
+| <a href="https://www.facebook.com/physisinvest"><img src="images/icons/facebook.png" width="50px"></img></a> |
 
 ### Sandbox Member: ###
 * Member Since: { sandbox_start_date }
