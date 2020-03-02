@@ -1,10 +1,10 @@
 ###### Copy this code by clicking edit (Don't edit this template file!) 
 ###### Then create a new page pasting this code as a basic layout
 ###### Edit the curly braces with your company information, delete any unneeded text
-[[https://physisinvest.com/assets/images/physisinvest-logo.png]]
-{ physisinvest}
+[[image:https://physisinvest.com/assets/images/physisinvest-logo.png]]
+physisinvest
 ========
-<a href="{ https://physisinvest.com/ }">{ https://physisinvest.com/e }</a>
+<a href=" https://physisinvest.com/ "> https://physisinvest.com/</a>
 
 { Company description }
 
