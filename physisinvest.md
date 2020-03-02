@@ -25,7 +25,6 @@ Physis Investment empowers investors to build customized investments and track t
 
 ### Sandbox Member: ###
 * Member Since: 1 march 2020
-* Alumni Since: { sandbox_alumni_start_date }
 
 ### Team Information ###
 
