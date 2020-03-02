@@ -1,6 +1,3 @@
-###### Copy this code by clicking edit (Don't edit this template file!) 
-###### Then create a new page pasting this code as a basic layout
-###### Edit the curly braces with your company information, delete any unneeded text
 ![](https://physisinvest.com/assets/images/colour.webp)
 
 Physis Investment
@@ -32,7 +29,7 @@ Physis Investment empowers investors to build customized investments and track t
 |---------|------|------|---------------|----------|---------|-------|--------|
 | <img src="{ person1_image }" width="50px"> | Stefania Di Bartolomeo | Founder | stefania@physisinvest.com |  https://www.linkedin.com/in/stefanialea/ |  |  | investment and portfoldio management |
 | <img src="{ person1_image }" width="50px"> | Louise Lista | Head of IT | info@physisinvest.com | https://www.linkedin.com/in/louiselista/ |  |  | fullstack developer and project management |
-| <img src="{ person1_image }" width="50px"> | Juan Velero | Architectur } | info@physisinvest.com | https://www.linkedin.com/in/juan-valero-78356083/ |  |  | { node.js angular aws golang } |
+| <img src="{ person1_image }" width="50px"> | Juan Velero | Architectur | info@physisinvest.com | https://www.linkedin.com/in/juan-valero-78356083/ |  |  | node.js angular aws golang |
 
 ### Contributed To ###
 Links to repos and wiki articles with details to record their **Give Backs**
