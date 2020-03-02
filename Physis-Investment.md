@@ -27,7 +27,7 @@ Physis Investment empowers investors to build customized investments and track t
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
-| <img src="{ person1_image }" width="50px"> | Stefania Di Bartolomeo | Founder | stefania@physisinvest.com |  https://www.linkedin.com/in/stefanialea/ |  |  | investment and portfoldio management |
+| <img src="{ person1_image }" width="50px"> | Stefania Di Bartolomeo | Founder | stefania@physisinvest.com |  https://www.linkedin.com/in/stefanialea/ |  |  | investment and portfolio management |
 | <img src="{ person1_image }" width="50px"> | Louise Lista | Head of IT | info@physisinvest.com | https://www.linkedin.com/in/louiselista/ |  |  | fullstack developer and project management |
 | <img src="{ person1_image }" width="50px"> | Juan Velero | Architectur | info@physisinvest.com | https://www.linkedin.com/in/juan-valero-78356083/ |  |  | node.js angular aws golang |
 
