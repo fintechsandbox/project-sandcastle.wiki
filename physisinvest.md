@@ -7,7 +7,7 @@ physisinvest
 ========
 <a href=" https://physisinvest.com/ "> https://physisinvest.com/</a>
 
-Physis Investment empowers investors to build customized investment and track environmental and social impact of their portfolios.
+Physis Investment empowers investors to build customized investments and track the environmental and social impact of their portfolios.
 
 ### Company Information ###
 
