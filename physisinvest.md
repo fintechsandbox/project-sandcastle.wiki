@@ -1,7 +1,7 @@
 ###### Copy this code by clicking edit (Don't edit this template file!) 
 ###### Then create a new page pasting this code as a basic layout
 ###### Edit the curly braces with your company information, delete any unneeded text
-![](https://physisinvest.com/assets/images/physisinvest-logo.png)
+![](https://physisinvest.com/assets/images/colour.webp)
 
 physisinvest
 ========
