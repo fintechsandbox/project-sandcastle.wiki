@@ -31,4 +31,8 @@ aegis llc is committed to enterprise and financial transformation through the ap
 Links to repos and wiki articles with details to record their **Give Backs**
 
 ### Product Description ###
-A description of the product being offered (very similar format to Data-Provider)
+Our platform, Stance[sm] defines, visualizes and scores the financial health of individuals, households and communities in a 3D/Interactive form while building a robust view of those factors that serve or undermine it.
+
+It does the hardwork of integrating, analyzing and processing the complex data that makes up an individual's financial life and then visualizes it in a form that greatly facilities understanding, awareness and improves decision making at every stage of their financial lives.
+
+Stance's holisitic and actionable view of an individual's financial behavior and state and the impact of their behaviours, products and services, policies and regulations and economic environment on it also provides well-intentioned organizations with the means to improve service levels, competitiveness, efficiencies or profitablity.
