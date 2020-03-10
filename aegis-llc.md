@@ -18,14 +18,14 @@ aegis llc is committed to enterprise and financial transformation through the ap
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img></a> |
 
 ### Sandbox Member: ###
-* Member Since: { sandbox_start_date }
-* Alumni Since: { sandbox_alumni_start_date }
+* Member Since: Oct 2019
+* Alumni Since: 
 
 ### Team Information ###
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
-| <img src="{ person1_image }" width="50px"> | { person1_name } | { person1_role } | { person1_email } | { person1_linkedin } | { person1_twitter } | { person1_slack } | { person1_skills } |
+| <img src="{ person1_image }" width="50px"> |Reginald Maisonneuve | Pres. & Founder | reg@edea.io | https://www.linkedin.com/in/reginaldmaisonneuve | { person1_twitter } | { person1_slack } | Strategy & Operations |
 
 ### Contributed To ###
 Links to repos and wiki articles with details to record their **Give Backs**
