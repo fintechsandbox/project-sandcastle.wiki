@@ -4,12 +4,7 @@
 
 | Contact | Details |
 | :-- | :-- |
-| <a href="mailto:steve@bountium.org"><img src="images/icons/email.png" width="50px"></img></a> | <a href="https://www.linkedin.com/company/bountium-project/"><img src="images/icons/linkedin.png" width="50px"></img></a> |
-| <a href="tel:781-898-8962"><img src="images/icons/phone.png" width="50px"></img></a>    |
-
-| Social Media |
-| --- |
-| <a href="https://twitter.com/bountium"><img src="images/icons/twitter.png" width="50px"></img></a> |
+| <a href="mailto:steve@bountium.org"><img src="images/icons/email.png" width="50px"></img></a> | <a href="https://www.linkedin.com/company/bountium-project/"><img src="images/icons/linkedin.png" width="50px"></img></a> | <a href="tel:781-898-8962"><img src="images/icons/phone.png" width="50px"></img></a> | <a href="https://twitter.com/bountium"><img src="images/icons/twitter.png" width="50px"></img></a> |
 
 ### Sandbox Member: ###
 * Member Since: August 17, 2020
