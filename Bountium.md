@@ -13,7 +13,7 @@
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
-| <img src="https://pbs.twimg.com/profile_images/1194434802625269760/sRISc9r5_400x400.jpg" width="50px"> | Steve Flanagan | CEO | steve@bountium.org | https://linkedin.com/in/steve-flanagan-tech | https://twitter.com/flevestanagan | TBD | Sales; Software development (mainly working with smart contracts, python/django, React/redux) |
+| <img src="https://pbs.twimg.com/profile_images/1194434802625269760/sRISc9r5_400x400.jpg" width="50px"> | Steve Flanagan | CEO | steve@bountium.org | https://linkedin.com/in/steve-flanagan-tech | https://twitter.com/flevestanagan | TBD | Sales; Software development (mainly working with smart contracts, python/django, React/redux); webscraping and data cleansing |
 
 ### Contributed To ###
 Links to repos and wiki articles with details to record their **Give Backs**
