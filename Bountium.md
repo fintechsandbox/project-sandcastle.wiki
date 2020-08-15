@@ -1,8 +1,3 @@
-###### Copy this code by clicking edit (Don't edit this template file!) 
-###### Then create a new page pasting this code as a basic layout
-###### Edit the curly braces with your company information, delete any unneeded text
-[[images/https://app.bountium.org/static/media/logo.980300c8.png]]
-Bountium
 ========
 <a href="https://bountium.org">Bountium</a>
 
