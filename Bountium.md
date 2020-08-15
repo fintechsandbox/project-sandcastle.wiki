@@ -1,4 +1,3 @@
-========
 <a href="https://bountium.org">Bountium</a>
 
 Bountium digitises the Letter of Credit experience through digital document transfer, automatic compliance aids, and communication tooling that keeps every party looped in.
