@@ -19,4 +19,4 @@
 Links to repos and wiki articles with details to record their **Give Backs**
 
 ### Product Description ###
-Our software converts Letters of credit from the paper-based, meeting-heavy process of today to a digital-first, automated, real-time process that is transparent, efficient, and easy. Find details <a href="https://bountium.org/solution">here</a>, and get in touch <a href="mailto:steve@bountium.org">here</a>to request a demo (even just for fun! We love demoing)
+Our software converts Letters of credit from the paper-based, meeting-heavy process of today to a digital-first, automated, real-time process that is transparent, efficient, and easy. Find details <a href="https://bountium.org/solution">here</a>, and get in touch <a href="mailto:steve@bountium.org">here</a> to request a demo (even just for fun! We love demoing)
