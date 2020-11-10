@@ -2,17 +2,17 @@
 ###### Then create a new page pasting this code as a basic layout
 ###### Edit the curly braces with your company information, delete any unneeded text
 [[images/{ logo }]]
-{ name }
+{ Sentimetre, Inc. }
 ========
-<a href="{ website }">{ website }</a>
+<a href="{ website }">{https://sentimetre.com}</a>
 
-{ Company description }
+{ Sentimetre is building a multilingual sentiment analysis engine, using big data and predictive analytics to optimize investment research and portfolio construction. Our specialty is developing models for aggregating trade signals from unstructured data sets. Our models are targeted towards generating alpha from financial statements, regulatory announcements, news articles and Twitter. }
 
 ### Company Information ###
-
+//
 | Contact | Details |
 | :-- | :-- |
-| <a href="mailto:{ email }"><img src="images/icons/email.png" width="50px"></img></a> | <a href="{ linkedin }"><img src="images/icons/linkedin.png" width="50px"></img></a> |
+| <a href="mailto:{ eric.ontieri@sentimetre.com }"><img src="images/icons/email.png" width="50px"></img></a> | <a href="{ linkedin }"><img src="images/icons/linkedin.png" width="50px"></img></a> |
 | <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img></a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img></a> |
 | | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img></a> |
 
@@ -23,7 +23,7 @@
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img></a> |
 
 ### Sandbox Member: ###
-* Member Since: { sandbox_start_date }
+* Member Since: { 09/28/2020 }
 * Alumni Since: { sandbox_alumni_start_date }
 
 ### Team Information ###
