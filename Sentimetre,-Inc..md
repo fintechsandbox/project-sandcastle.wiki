@@ -1,12 +1,10 @@
-###### Copy this code by clicking edit (Don't edit this template file!) 
-###### Then create a new page pasting this code as a basic layout
-###### Edit the curly braces with your company information, delete any unneeded text
-[[images/{ logo }]]
+
+[[https://github.com/Twabeeric/TRACEFixedIncomeRetailPriceMarkupAnalysis/blob/master/Sentimetre%20Inc%20Logo.jpg]]
 { Sentimetre, Inc. }
 ========
 <a href="{ website }">https://sentimetre.com</a>
 
-{ Sentimetre is building a multilingual sentiment analysis engine, using big data and predictive analytics to optimize investment research and portfolio construction. Our specialty is developing models for aggregating trade signals from unstructured data sets. Our models are targeted towards generating alpha from financial statements, regulatory announcements, news articles and Twitter. }
+ Sentimetre is building a multilingual sentiment analysis engine, using big data and predictive analytics to optimize investment research and portfolio construction. Our specialty is developing models for aggregating trade signals from unstructured data sets. Our models are targeted towards generating alpha from financial statements, regulatory announcements, news articles and Twitter. 
 
 ### Company Information ###
 //
