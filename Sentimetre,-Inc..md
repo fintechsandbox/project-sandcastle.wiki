@@ -21,7 +21,7 @@ Sentimetre, Inc.
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img></a> |
 
 ### Sandbox Member: ###
-* Member Since: { 09/28/2020 }
+* Member Since:  09/28/2020 
 * Alumni Since: { sandbox_alumni_start_date }
 
 ### Team Information ###
