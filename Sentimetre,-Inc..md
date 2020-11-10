@@ -4,7 +4,7 @@
 [[images/{ logo }]]
 { Sentimetre, Inc. }
 ========
-<a href="{ website }">{https://sentimetre.com}</a>
+<a href="{ website }">https://sentimetre.com</a>
 
 { Sentimetre is building a multilingual sentiment analysis engine, using big data and predictive analytics to optimize investment research and portfolio construction. Our specialty is developing models for aggregating trade signals from unstructured data sets. Our models are targeted towards generating alpha from financial statements, regulatory announcements, news articles and Twitter. }
 
