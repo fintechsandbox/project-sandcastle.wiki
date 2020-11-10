@@ -1,6 +1,6 @@
 
 [[https://github.com/Twabeeric/TRACEFixedIncomeRetailPriceMarkupAnalysis/blob/master/Sentimetre%20Inc%20Logo.jpg]]
-{ Sentimetre, Inc. }
+Sentimetre, Inc. 
 ========
 <a href="{ website }">https://sentimetre.com</a>
 
@@ -10,7 +10,7 @@
 //
 | Contact | Details |
 | :-- | :-- |
-| <a href="mailto:{ eric.ontieri@sentimetre.com }"><img src="images/icons/email.png" width="50px"></img></a> | <a href="{ linkedin }"><img src="images/icons/linkedin.png" width="50px"></img></a> |
+| <a href="mailto: eric.ontieri@sentimetre.com "><img src="images/icons/email.png" width="50px"></img></a> | <a href="{ linkedin }"><img src="images/icons/linkedin.png" width="50px"></img></a> |
 | <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img></a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img></a> |
 | | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img></a> |
 
