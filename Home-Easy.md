@@ -1,4 +1,4 @@
-[[images/Home Easy.PNG]]
+[[images/Home-Easy.PNG]]
 Home Easy
 ========
 <a href="{ website }">https://www.homeeasy.com/</a>
