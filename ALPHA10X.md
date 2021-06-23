@@ -1,17 +1,19 @@
 
 [[images/{ logo }]]
-{ name }
+ALPHA10X
 ========
 <a href="https://www.alpha10x.com">Website</a>
 
-{ Company description }
+ALPHA10X is an AI-powered investment platform designed for a wide range of technology investor classes and
+public/private organizations. The AI discovers signals and insights into big data and shapes them into knowledge,
+connections, scores, and predictions. 
 
 ### Company Information ###
 
 | Contact | Details |
 | :-- | :-- |
-| <a href="mailto:{ email }"><img src="images/icons/email.png" width="50px"></img></a> | <a href="{ linkedin }"><img src="images/icons/linkedin.png" width="50px"></img></a> |
-| <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img></a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img></a> |
+| <a href="mailto:kuanysh@alpha10x.com"><img src="images/icons/email.png" width="50px"></img></a> | <a href="https://www.linkedin.com/company/alpha10x/"><img src="images/icons/linkedin.png" width="50px"></img></a> |
+| <a href="tel:+33 0 7 49 18 95 60"><img src="images/icons/phone.png" width="50px"></img></a>    | <a href="https://www.crunchbase.com/organization/alpha10x"><img src="images/icons/crunchbase.jpg" width="50px"></img></a> |
 | | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img></a> |
 
 | Social Media |
