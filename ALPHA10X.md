@@ -30,9 +30,8 @@ connections, scores, and predictions.
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
-| <img src="https://avatars.githubusercontent.com/u/45402500?v=4" width="50px"> | Amine Majdoubi | Head of Development | aminem@alpha10x.com | 
-https://fr.linkedin.com/ahmedaminemajdoubi | { person1_twitter } | { person1_slack } | { person1_skills } |
-|<img src="https://avatars.githubusercontent.com/u/38066895?s=400&u=e20b85a692da830d4b756d38d45e155cca046739&v=4" width="50px">| Kuanysh Bakirov | Data Engineer | kuanysh@alpha10x.com | https://www.linkedin.com/in/kuanysh-bakirov/ |  { person1_twitter } | { person1_slack } | { person1_skills } |
+| <img src="https://avatars.githubusercontent.com/u/45402500?v=4" width="50px"> | Amine Majdoubi | Head of Development | aminem@alpha10x.com |h ttps://fr.linkedin.com/ahmedaminemajdoubi/ |  |  |  |
+|<img src="https://avatars.githubusercontent.com/u/38066895?s=400&u=e20b85a692da830d4b756d38d45e155cca046739&v=4" width="50px">| Kuanysh Bakirov | Data Engineer | kuanysh@alpha10x.com | https://www.linkedin.com/in/kuanysh-bakirov/ |  |  |  |
 
 ### Contributed To ###
 Links to repos and wiki articles with details to record their **Give Backs**
