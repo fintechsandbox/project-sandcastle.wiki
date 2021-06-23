@@ -23,14 +23,16 @@ connections, scores, and predictions.
 | <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img></a> |
 
 ### Sandbox Member: ###
-* Member Since: { sandbox_start_date }
-* Alumni Since: { sandbox_alumni_start_date }
+* Member Since: 6/16/2021
+* Alumni Since: 
 
 ### Team Information ###
 
 | Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |---------|------|------|---------------|----------|---------|-------|--------|
-| <img src="{ person1_image }" width="50px"> | { person1_name } | { person1_role } | { person1_email } | { person1_linkedin } | { person1_twitter } | { person1_slack } | { person1_skills } |
+| <img src="https://avatars.githubusercontent.com/u/45402500?v=4" width="50px"> | Amine Majdoubi | Head of Development | aminem@alpha10x.com | 
+https://fr.linkedin.com/ahmedaminemajdoubi | { person1_twitter } | { person1_slack } | { person1_skills } |
+|<img src="https://avatars.githubusercontent.com/u/38066895?s=400&u=e20b85a692da830d4b756d38d45e155cca046739&v=4" width="50px">|
 
 ### Contributed To ###
 Links to repos and wiki articles with details to record their **Give Backs**
