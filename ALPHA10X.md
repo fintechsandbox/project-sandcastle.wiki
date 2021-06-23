@@ -2,7 +2,7 @@
 [[images/{ logo }]]
 { name }
 ========
-<a href="{ alpha10x.com}">Website</a>
+<a href="https://www.alpha10x.com">Website</a>
 
 { Company description }
 
