@@ -18,7 +18,7 @@ connections, scores, and predictions.
 
 
 ### Sandbox Member: ###
-* Member Since: 6/16/2021
+* Member Since: 16/6/2021
 
 ### Team Information ###
 
