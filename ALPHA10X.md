@@ -1,5 +1,6 @@
 
-[[images/{ logo }]]
+<img src="https://www.alpha10x.com/wp-content/uploads/2021/02/ALPHA_Logo_Color.png" width="500px">
+
 ALPHA10X
 ========
 <a href="https://www.alpha10x.com">Website</a>
