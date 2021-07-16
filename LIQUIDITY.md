@@ -1,4 +1,4 @@
-![Logo](https://www.crunchbase.com/organization/liquidity)
+
 
 [www.tryliquidity.com](https://www.tryliquidity.com/)
 <a href="{ website }"></a>
