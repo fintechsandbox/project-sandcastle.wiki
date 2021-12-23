@@ -22,7 +22,7 @@ The ID Card Network
 
 | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
 |------|------|---------------|----------|---------|-------|--------|
-| Aidan McCarty | CEO, Founde | Aidan@Unum.ID | https://www.linkedin.com/in/aidan-mccarty/ |
+| Aidan McCarty | CEO, Founder | Aidan@Unum.ID | https://www.linkedin.com/in/aidan-mccarty/ |
 | Liam McCarty | CEO, Founder | Liam@Unum.ID | https://www.linkedin.com/in/liammccarty/ |
 
 ### Contributed To ###
