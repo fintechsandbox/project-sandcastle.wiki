@@ -1,10 +1,7 @@
 ###### Copy this code by clicking edit (Don't edit this template file!) 
 ###### Then create a new page pasting this code as a basic layout
 ###### Edit the curly braces with your company information, delete any unneeded text
-{
-![logo_square_white](https://user-images.githubusercontent.com/10335387/162805335-d9194513-2d2a-4d70-a441-8ab7c61817bf.png)
-
-}
+{![logo_square_white](https://user-images.githubusercontent.com/10335387/162805613-888d1874-7528-431f-a45c-6455e204e6ef.png)}
 { Findi }
 ========
 <a href="{ https://findi.tech }">{ https://findi.tech }</a>
